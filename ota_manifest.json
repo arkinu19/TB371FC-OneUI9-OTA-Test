@@ -9,9 +9,9 @@
       "release_date": "2026-12-09",
       "file_name": "TB371FC_R7_OTA_Adreno_v676.68_Turnip_26.3.zip",
       "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v11/TB371FC_R7_OTA_Adreno_v676.68_Turnip_26.3.zip",
-      "sha256": "c2bba597a58a059dbca4c0bf041db6f4a2404db396adae9e89c2e75b796fd2c8",
-      "size_bytes": 59713941,
-      "changelog": "• [테스트] Adreno V@0676.68 (2025-02-17, 32/64-bit GLES + 32-bit Vulkan + ION libdmabufheap) + Mesa Turnip 26.3.0 (64-bit Vulkan 1.3.363) 통합 GPU 드라이버\n• 신규 벤더 라이브러리 6개 1회 자동 추출 및 OverlayFS/MagicMount 지원 x810-ota-apply 포함\n• 문제 발생 시 강제 재부팅 2회(자동 롤백) 또는 ⋮ -> 공식 저장소로 즉시 복구 가능"
+      "sha256": "80af641ad10d769559ccd8f67004c8ea20f5401669ec65a1083a85f368a57e24",
+      "size_bytes": 56124769,
+      "changelog": "[테스트 빌드] Adreno V@0676.68 (2025-02-17, OpenGL ES 3.2) + Mesa Turnip 26.3.0 (Vulkan) 통합 GPU 드라이버 OTA (부팅 멈춤 수정: 신규 파일 없는 1:1 bind-mount 리매핑 + early-hal gralloc UUID v2 호환 패치, 실기기 정상 부팅 검증 완료)"
     },
     {
       "version_code": 10,
