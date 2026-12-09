@@ -1,27 +1,17 @@
 {
-  "latest_version_code": 11,
-  "latest_version_name": "R7.3-Adreno676-Turnip-Test",
-  "release_date": "2026-12-09",
+  "latest_version_code": 13,
+  "latest_version_name": "R7.6-Test",
+  "release_date": "2026-12-10",
   "releases": [
     {
-      "version_code": 11,
-      "version_name": "R7.3-Adreno676-Turnip-Test",
-      "release_date": "2026-12-09",
-      "file_name": "TB371FC_R7_OTA_Adreno_v676.68_Turnip_26.3.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v11/TB371FC_R7_OTA_Adreno_v676.68_Turnip_26.3.zip",
-      "sha256": "80af641ad10d769559ccd8f67004c8ea20f5401669ec65a1083a85f368a57e24",
-      "size_bytes": 56124769,
-      "changelog": "[테스트 빌드] Adreno V@0676.68 (2025-02-17, OpenGL ES 3.2) + Mesa Turnip 26.3.0 (Vulkan) 통합 GPU 드라이버 OTA (부팅 멈춤 수정: 신규 파일 없는 1:1 bind-mount 리매핑 + early-hal gralloc UUID v2 호환 패치, 실기기 정상 부팅 검증 완료)"
-    },
-    {
-      "version_code": 10,
-      "version_name": "R7.3-Turnip-Test",
-      "release_date": "2026-12-09",
-      "file_name": "TB371FC_R7_OTA_Turnip_26.3_Only.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v10/TB371FC_R7_OTA_Turnip_26.3_Only.zip",
-      "sha256": "9c79f233cda119bf3e824960ca792d5ec1bf6e3b3aec1d2a5935da381f2a2056",
-      "size_bytes": 2640049,
-      "changelog": "• [테스트] Mesa Turnip 26.3.0 (64-bit Vulkan 1.3.363) 단독 드라이버 애드온\n• 순정 OpenGL ES(V@0502.39) 유지, Vulkan만 Turnip으로 교체\n• 문제 발생 시 ⋮ -> 공식 저장소 -> 최신 버전 다시 다운로드 또는 순정 롤백으로 즉시 복구 가능"
+      "version_code": 13,
+      "version_name": "R7.6-Test",
+      "release_date": "2026-12-10",
+      "file_name": "TB371FC_OneUI9.0_R7.6_Test_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v13/TB371FC_OneUI9.0_R7.6_Test_OTA.zip",
+      "sha256": "d92c6cda32897499582429fbe94d92494d74f6e1edae0539368757563c21384a",
+      "size_bytes": 70875895,
+      "changelog": "[TB371FC One UI 9.0 R7.6-Test (삼성노트 손가락 그리기 테스트 빌드)]\n\n1. 삼성노트 '손가락으로 그리기 켜기/끄기' 메뉴 활성화\n   - framework.jar(SemFloatingFeature)에서 삼성노트(com.samsung.android.app.notes)에 한해 SEC_FLOATING_FEATURE_FRAMEWORK_CONFIG_SPEN_VERSION=72를 반환하도록 패치했습니다.\n   - 순정 삼성노트 APK를 수정하지 않으므로 기존 설치/미설치 및 스토어 업데이트와 무관하게 자동 적용됩니다.\n\n2. R7.5의 모든 수정사항 포함 (잠금화면 변경 -38 수정, 카메라 동영상 전환/스테레오 녹음 수정, 업데이트 앱 커피주기 버튼)"
     }
   ]
 }
