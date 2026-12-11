@@ -1,25 +1,25 @@
 {
   "latest_version_code": -4,
-  "latest_version_name": "OTA App Remote Pen Diagnostics (Manual Test)",
+  "latest_version_name": "Pen Companion ZUI + Remote Buttons (Manual Test)",
   "release_date": "2026-12-11",
   "releases": [
     {
       "version_code": -4,
-      "version_name": "OTA App Remote Pen Diagnostics (Manual Test)",
+      "version_name": "Pen Companion ZUI + Remote Buttons (Manual Test)",
       "release_date": "2026-12-11",
-      "file_name": "TB371FC_OneUI9.0_FotaAgent_Remote_Pen_Diagnostics_ManualTest_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-ota-app-pen-remote-diagnostics-1/TB371FC_OneUI9.0_FotaAgent_Remote_Pen_Diagnostics_ManualTest_OTA.zip",
-      "sha256": "36699f23b49803bfc5a6c0de9e36d81dbf8966502255f0ef0db931d81907f298",
-      "size_bytes": 1000631,
-      "changelog": "OTA 앱의 버그 리포트 → 펜 진단에 ‘원격 버튼 진단’을 추가했습니다. 펜을 연결한 상태에서 화면 멀리서 버튼을 1·2·3회 순서대로 누르고 결과를 첨부하세요. 블루투스 채널 정보와 펜 키만 확인하며, 별도 펜 앱 패치는 필요 없습니다. 전송 전까지 업로드하지 않습니다. 기존 근접 펜 진단과 버그 리포트 공유도 유지됩니다.",
+      "file_name": "TB371FC_OneUI9.0_Pen_ZUI_Mapping_ManualTest_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-pen-zui-mapping-1/TB371FC_OneUI9.0_Pen_ZUI_Mapping_ManualTest_OTA.zip",
+      "sha256": "36471c3912a39b1de6063228702c1ad781ac2bddd8cd9c3167e213d2a8811a46",
+      "size_bytes": 300560,
+      "changelog": "R7.6(v15) 전용 수동 시험판입니다. 펜 앱에서 One UI/ZUI식 메뉴, 원격 1·2·3회 동작과 Easy Jot을 선택할 수 있습니다. 기본값은 기존 동작을 유지합니다. 17EF:612B의 매핑 파일은 적용됐지만 실제 클릭은 검증 전입니다. 기기에서 먼 거리 1·2·3회 테스트 전 펜을 재연결하세요.",
       "changelog_i18n": {
-        "ko": "OTA 앱의 버그 리포트 → 펜 진단에 ‘원격 버튼 진단’을 추가했습니다. 펜을 연결한 상태에서 화면 멀리서 버튼을 1·2·3회 순서대로 누르고 결과를 첨부하세요. 블루투스 채널 정보와 펜 키만 확인하며, 별도 펜 앱 패치는 필요 없습니다. 전송 전까지 업로드하지 않습니다. 기존 근접 펜 진단과 버그 리포트 공유도 유지됩니다.",
-        "en": "Adds Remote button diagnostics under Bug report → Pen diagnostics in the OTA app. With the pen connected, press its button once, twice, and three times away from the screen, then attach the results. It checks Bluetooth channel metadata and pen keys only and does not need a separate Pen Companion patch. Nothing is uploaded until you tap Send. Existing near-screen diagnostics and report sharing remain available.",
-        "ja": "OTA アプリの「バグ報告 → ペン診断」にリモートボタン診断を追加しました。ペンを接続し、画面から離れて1回、2回、3回押した後、結果を添付してください。Bluetooth チャンネル情報とボタン入力のみを確認します。別のペンアプリ更新は不要で、送信ボタンを押すまでアップロードされません。",
-        "zh-CN": "在 OTA 应用的“错误报告 → 触控笔诊断”中添加遥控按钮诊断。连接触控笔后，将笔远离屏幕，依次按一下、两下、三下，再附加结果。仅检查蓝牙通道信息和触控笔按键，无需单独更新触控笔应用，点击发送前不会上传。",
-        "zh-TW": "在 OTA 應用程式的「錯誤回報 → 觸控筆診斷」新增遙控按鈕診斷。連線後將筆遠離螢幕，依序按一下、兩下、三下，再附加結果。只檢查藍牙通道資訊與觸控筆按鍵，無須獨立更新觸控筆程式，按下傳送前不會上傳。",
-        "vi": "Thêm chẩn đoán nút từ xa trong Báo cáo lỗi → Chẩn đoán bút của ứng dụng OTA. Khi bút đã kết nối, giữ xa màn hình rồi nhấn nút một, hai và ba lần trước khi đính kèm kết quả. Chỉ kiểm tra thông tin kênh Bluetooth và nút bút, không cần cập nhật ứng dụng bút riêng và không tải lên trước khi nhấn Gửi.",
-        "ru": "В приложении OTA добавлена диагностика удалённой кнопки в меню «Отчёт об ошибке → Диагностика пера». Подключите перо, отведите его от экрана, нажмите кнопку один, два и три раза, затем прикрепите результат. Проверяются только параметры канала Bluetooth и клавиши пера. Обновлять отдельное приложение пера не нужно, данные отправляются только после нажатия «Отправить»."
+        "ko": "R7.6(v15) 전용 수동 시험판입니다. 펜 앱에서 One UI/ZUI식 메뉴, 원격 1·2·3회 동작과 Easy Jot을 선택할 수 있습니다. 기본값은 기존 동작을 유지합니다. 17EF:612B의 매핑 파일은 적용됐지만 실제 클릭은 검증 전입니다. 기기에서 먼 거리 1·2·3회 테스트 전 펜을 재연결하세요.",
+        "en": "Manual test for R7.6 (v15) only. Choose the One UI or ZUI-style menu, remote button actions for one, two or three presses, and Easy Jot in Pen Companion. Original behavior stays on by default. The 17EF:612B key layout has been deployed, but actual pen clicks are unverified. Reconnect the pen before testing away from the screen.",
+        "ja": "R7.6（v15）専用の手動テストです。ペンアプリで One UI／ZUI 風メニュー、リモートボタンの1・2・3回押し、Easy Jot を選択できます。既定では従来の動作を維持します。17EF:612B のキーマップは適用済みですが、実機のペン操作は未確認です。画面から離れて試す前にペンを再接続してください。",
+        "zh-CN": "仅适用于 R7.6（v15）的手动测试版。可在触控笔应用中选择 One UI／ZUI 风格菜单、自定义遥控按键的单击、双击和三击，以及启用 Easy Jot。默认保留原有行为。已部署 17EF:612B 按键映射，但实际按键尚未验证。请重新连接触控笔，再远离屏幕测试。",
+        "zh-TW": "僅適用於 R7.6（v15）的手動測試版。可在觸控筆應用程式選擇 One UI／ZUI 風格選單、自訂遙控按鈕的單按、雙按和三按，以及開啟 Easy Jot。預設保留原有操作。已套用 17EF:612B 按鍵對應，但尚未用實體筆驗證。請重新連線後將筆遠離螢幕測試。",
+        "vi": "Bản thử nghiệm thủ công chỉ dành cho R7.6 (v15). Trong ứng dụng bút, bạn có thể chọn menu One UI hoặc kiểu ZUI, tùy chỉnh một, hai hoặc ba lần nhấn nút từ xa và bật Easy Jot. Mặc định vẫn giữ cách hoạt động cũ. Đã áp dụng ánh xạ 17EF:612B nhưng chưa xác minh nút trên bút thật. Hãy kết nối lại bút rồi thử khi để bút xa màn hình.",
+        "ru": "Ручной тест только для R7.6 (v15). В приложении пера можно выбрать меню One UI или в стиле ZUI, настроить одно, два или три удалённых нажатия и включить Easy Jot. По умолчанию сохраняется прежнее поведение. Раскладка 17EF:612B применена, но нажатия на физическом пере ещё не проверены. Перед тестом вдали от экрана переподключите перо."
       },
       "manual_only": true
     },
