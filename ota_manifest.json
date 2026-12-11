@@ -69,6 +69,26 @@
       "sha256": "d92c6cda32897499582429fbe94d92494d74f6e1edae0539368757563c21384a",
       "size_bytes": 70875895,
       "changelog": "[TB371FC One UI 9.0 R7.6-Test (삼성노트 손가락 그리기 테스트 빌드)]\n\n1. 삼성노트 '손가락으로 그리기 켜기/끄기' 메뉴 활성화\n   - framework.jar(SemFloatingFeature)에서 삼성노트(com.samsung.android.app.notes)에 한해 SEC_FLOATING_FEATURE_FRAMEWORK_CONFIG_SPEN_VERSION=72를 반환하도록 패치했습니다.\n   - 순정 삼성노트 APK를 수정하지 않으므로 기존 설치/미설치 및 스토어 업데이트와 무관하게 자동 적용됩니다.\n\n2. R7.5의 모든 수정사항 포함 (잠금화면 변경 -38 수정, 카메라 동영상 전환/스테레오 녹음 수정, 업데이트 앱 커피주기 버튼)"
+    },
+    {
+      "version_code": -1,
+      "version_name": "Samsung Notes Pen Button (Manual Test)",
+      "manual_only": true,
+      "release_date": "2026-12-11",
+      "file_name": "TB371FC_OneUI9.0_SamsungNotes_PenButton_ManualTest_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-samsung-notes-pen-button-1/TB371FC_OneUI9.0_SamsungNotes_PenButton_ManualTest_OTA.zip",
+      "sha256": "d67a3fe0c9d283a2c90931830c31bbd09200c45b5556596bb5c9d709a3803281",
+      "size_bytes": 21401197,
+      "changelog": "삼성노트에서 TB371FC 내장 NVT 펜의 버튼을 누른 채 획을 시작하면 지우개로 동작하도록 시험하는 단독 패치입니다. 버튼을 떼고 그리는 다음 획은 필기로 돌아와야 합니다. 정식 R7.6 기준 프레임워크 위에만 적용하세요. OTA 버전 번호는 바뀌지 않습니다. 실기 펜 동작은 아직 미검증입니다.",
+      "changelog_i18n": {
+        "ko": "삼성노트에서 TB371FC 내장 NVT 펜의 버튼을 누른 채 획을 시작하면 지우개로 동작하도록 시험하는 단독 패치입니다. 버튼을 떼고 그리는 다음 획은 필기로 돌아와야 합니다. 정식 R7.6 기준 프레임워크 위에만 적용하세요. OTA 버전 번호는 바뀌지 않습니다. 실기 펜 동작은 아직 미검증입니다.",
+        "en": "Manual test patch for the built-in TB371FC NVT pen in Samsung Notes. Hold the button before starting a stroke to erase; the next stroke after release should write. Use only with the matching R7.6 base. The installed OTA version number is unchanged. Physical pen behavior is unverified.",
+        "ja": "Samsung Notes 向けの TB371FC 内蔵 NVT ペンのボタンテストです。ボタンを押したまま書き始めると消しゴムになり、離した後の次の線は筆記に戻ります。同じ R7.6 ベースでのみ使用してください。OTA のバージョン番号は変わりません。実機動作は未検証です。",
+        "zh-CN": "三星笔记内置 NVT 触控笔按钮测试，仅适用于 TB371FC。按住按钮开始划线以擦除，松开后下一笔应恢复书写。仅适用于相同的 R7.6 基础版本。不会更改 OTA 版本号，实机效果尚未验证。",
+        "zh-TW": "三星筆記內建 NVT 觸控筆按鈕測試，僅適用 TB371FC。按住按鈕開始畫線可擦除，放開後的下一筆應恢復書寫。僅適用相同的 R7.6 基礎版本。不會更改 OTA 版本號，實機效果尚未驗證。",
+        "vi": "Bản thử nghiệm thủ công cho nút bút NVT tích hợp của TB371FC trong Samsung Notes. Giữ nút trước khi vẽ nét để tẩy; nét tiếp theo sau khi thả nút sẽ viết bình thường. Chỉ dùng với cùng bản nền R7.6. Số phiên bản OTA không thay đổi; chưa xác minh trên bút thật.",
+        "ru": "Ручной тест кнопки встроенного пера NVT на TB371FC в Samsung Notes. Удерживайте кнопку перед началом штриха для стирания; следующий штрих после отпускания должен снова писать. Используйте только с соответствующей базой R7.6. Номер версии OTA не меняется; работа с физическим пером не проверена."
+      }
     }
   ]
 }
