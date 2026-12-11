@@ -1,8 +1,27 @@
 {
-  "latest_version_code": 17,
-  "latest_version_name": "R7.6 HDMI Test (v17)",
+  "latest_version_code": 18,
+  "latest_version_name": "R7.6 HDMI Diagnostic (v18)",
   "release_date": "2026-12-11",
   "releases": [
+    {
+      "version_code": 18,
+      "version_name": "R7.6 HDMI Diagnostic (v18)",
+      "release_date": "2026-12-11",
+      "file_name": "TB371FC_OneUI9.0_R7.6_HDMI_Diagnostic_v18_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v18/TB371FC_OneUI9.0_R7.6_HDMI_Diagnostic_v18_OTA.zip",
+      "sha256": "81aa426a44aa866321c671ff84c0cae59b84cb52ece611eca4d7b62dbdec8282",
+      "size_bytes": 229941,
+      "changelog": "HDMI 진단 전용 테스트입니다. v17과 같은 오디오 정책을 유지하며 버그 리포트에 진단 로그만 추가합니다. 설치 후 재부팅하고 USB-C→HDMI를 연결한 상태에서 DeX 소리 스위치를 시험한 뒤, 케이블을 빼지 말고 같은 티켓에 로그 포함으로 답장해 주세요. 소리 수정을 포함하지 않습니다.",
+      "changelog_i18n": {
+        "ko": "HDMI 진단 전용 테스트입니다. v17과 같은 오디오 정책을 유지하며 버그 리포트에 진단 로그만 추가합니다. 설치 후 재부팅하고 USB-C→HDMI를 연결한 상태에서 DeX 소리 스위치를 시험한 뒤, 케이블을 빼지 말고 같은 티켓에 로그 포함으로 답장해 주세요. 소리 수정을 포함하지 않습니다.",
+        "en": "Diagnostic-only HDMI test. Keeps the v17 audio policy and adds HDMI details to attached bug reports. Reboot, connect the USB-C to HDMI adapter, try the DeX audio switch, and reply with logs in the same ticket before unplugging. This is not an audio fix.",
+        "ja": "HDMI 診断専用テストです。v17 の音声設定はそのままに、バグ報告に診断情報を追加します。再起動後に USB-C→HDMI を接続し、DeX の音声スイッチを試して、ケーブルを抜く前に同じチケットへログ付きで返信してください。音声の修正は含みません。",
+        "zh-CN": "这是 HDMI 诊断测试，保留 v17 音频策略，仅向错误报告添加诊断信息。重启后连接 USB-C 转 HDMI，试用 DeX 音频开关，并在拔线前在原工单附带日志回复。本版本不修复声音。",
+        "zh-TW": "這是 HDMI 診斷測試，保留 v17 音訊政策，只在錯誤回報中加入診斷資訊。重新啟動後接上 USB-C 轉 HDMI，試用 DeX 音訊開關，拔線前在原工單附上記錄回覆。本版本不修復聲音。",
+        "vi": "Bản thử nghiệm chỉ để chẩn đoán HDMI. Giữ nguyên chính sách âm thanh v17 và bổ sung thông tin vào báo cáo lỗi có đính kèm nhật ký. Sau khi khởi động lại, kết nối USB-C sang HDMI, thử bật âm thanh DeX rồi trả lời trong cùng phiếu hỗ trợ kèm nhật ký trước khi rút cáp. Đây chưa phải bản sửa âm thanh.",
+        "ru": "Тест предназначен только для диагностики HDMI. Он сохраняет аудиополитику v17 и добавляет диагностику в отчёты с журналами. Перезагрузите устройство, подключите USB-C–HDMI, проверьте переключатель звука DeX и отправьте журналы в том же обращении до отключения кабеля. Это не исправление звука."
+      }
+    },
     {
       "version_code": 17,
       "version_name": "R7.6 HDMI Test (v17)",
