@@ -1,8 +1,46 @@
 {
-  "latest_version_code": 13,
-  "latest_version_name": "R7.6-Test",
-  "release_date": "2026-12-10",
+  "latest_version_code": 17,
+  "latest_version_name": "R7.6 HDMI Test (v17)",
+  "release_date": "2026-12-11",
   "releases": [
+    {
+      "version_code": 17,
+      "version_name": "R7.6 HDMI Test (v17)",
+      "release_date": "2026-12-11",
+      "file_name": "TB371FC_OneUI9.0_R7.6_HDMI_Test_v17_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v17/TB371FC_OneUI9.0_R7.6_HDMI_Test_v17_OTA.zip",
+      "sha256": "dc128a0650f395f2e02302b829bbec8aa37f5df59ad756e6e020bb9a2e82760f",
+      "size_bytes": 5118,
+      "changelog": "DeX 유선 HDMI의 48 kHz 스테레오 PCM 출력 경로만 복구한 시험 빌드입니다. 모니터 실제 재생은 아직 검증하지 않았습니다. 정식 채널로 복귀하려면 버전 선택 설치에서 R7.6 Official Restore (v15)를 설치한 뒤 공식 저장소로 바꾸세요.",
+      "changelog_i18n": {
+        "ko": "DeX 유선 HDMI의 48 kHz 스테레오 PCM 출력 경로만 복구한 시험 빌드입니다. 모니터 실제 재생은 아직 검증하지 않았습니다. 정식 채널로 복귀하려면 버전 선택 설치에서 R7.6 Official Restore (v15)를 설치한 뒤 공식 저장소로 바꾸세요.",
+        "en": "Test build that restores only the wired DeX HDMI 48 kHz stereo PCM route. Playback on a monitor has not been verified. To return to stable, install R7.6 Official Restore (v15) from the version picker, then select the official repository.",
+        "ja": "有線 DeX の HDMI 48 kHz ステレオ PCM 出力経路のみを復旧するテストビルドです。モニターでの実際の再生は未検証です。正式版に戻すには、バージョン選択から R7.6 Official Restore (v15) をインストールし、公式リポジトリに切り替えてください。",
+        "zh-CN": "此测试版仅恢复有线 DeX 的 HDMI 48 kHz 立体声 PCM 输出路径，尚未验证显示器实际播放。要返回正式版，请在版本列表中安装 R7.6 Official Restore (v15)，再切换到官方仓库。",
+        "zh-TW": "此測試版僅恢復有線 DeX 的 HDMI 48 kHz 立體聲 PCM 輸出路徑，尚未驗證螢幕實際播放。若要回到正式版，請在版本清單中安裝 R7.6 Official Restore (v15)，再切換至官方儲存庫。",
+        "vi": "Bản thử nghiệm chỉ khôi phục đường xuất âm thanh PCM stereo 48 kHz qua HDMI cho DeX có dây. Chưa xác minh phát âm thanh trên màn hình. Để quay lại bản ổn định, hãy cài R7.6 Official Restore (v15) từ danh sách phiên bản, rồi chuyển sang kho chính thức.",
+        "ru": "Тестовая сборка восстанавливает только вывод стереозвука PCM 48 кГц по HDMI в проводном режиме DeX. Воспроизведение на мониторе ещё не проверено. Для возврата к стабильной версии установите R7.6 Official Restore (v15) из списка версий, затем переключитесь на официальный репозиторий."
+      }
+    },
+    {
+      "version_code": 15,
+      "version_name": "R7.6 Official Restore (v15)",
+      "release_date": "2026-12-11",
+      "file_name": "TB371FC_OneUI9.0_R7.6_Official_v15_HDMI_Restore_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v17/TB371FC_OneUI9.0_R7.6_Official_v15_HDMI_Restore_OTA.zip",
+      "sha256": "5c345ee51b95eb26959bde32e0020a71088ed241dd90cce3a40eb71e54ff161e",
+      "size_bytes": 70950433,
+      "changelog": "HDMI 시험 정책을 제거하고 정식 R7.6(v15) 파일과 기존 오디오 정책을 함께 복구합니다. 설치 후 공식 저장소를 선택하세요.",
+      "changelog_i18n": {
+        "ko": "HDMI 시험 정책을 제거하고 정식 R7.6(v15) 파일과 기존 오디오 정책을 함께 복구합니다. 설치 후 공식 저장소를 선택하세요.",
+        "en": "Restores the official R7.6 (v15) files and pre-test audio policy. After installation, select the official repository.",
+        "ja": "正式版 R7.6 (v15) のファイルとテスト前のオーディオ設定を復元します。インストール後、公式リポジトリを選択してください。",
+        "zh-CN": "恢复正式版 R7.6 (v15) 文件和测试前的音频策略。安装后请选择官方仓库。",
+        "zh-TW": "還原正式版 R7.6 (v15) 檔案及測試前的音訊政策。安裝後請選擇官方儲存庫。",
+        "vi": "Khôi phục các tệp của bản chính thức R7.6 (v15) và chính sách âm thanh trước khi thử nghiệm. Sau khi cài đặt, hãy chọn kho chính thức.",
+        "ru": "Восстанавливает файлы официальной версии R7.6 (v15) и исходную конфигурацию звука. После установки выберите официальный репозиторий."
+      }
+    },
     {
       "version_code": 13,
       "version_name": "R7.6-Test",
