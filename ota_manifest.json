@@ -24,6 +24,17 @@
       "manual_only": true
     },
     {
+      "version_code": -7,
+      "version_name": "R8 SB22: 612B 원격 버튼 분리 (수동 시험)",
+      "release_date": "2026-12-11",
+      "file_name": "TB371FC_R8_SB22_Passive_Buttons_Manual_Test.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r8-sb22-612b-passive-buttons/TB371FC_R8_SB22_Passive_Buttons_Manual_Test.zip",
+      "sha256": "0961e57c243583d37e8c78330794c33b73d9b5bcc77930540523232a1020fefe",
+      "size_bytes": 556826,
+      "changelog": "정식 R8(v20) 및 Lenovo 17EF:612B 전용 수동 시험판입니다. 기존 펜 필기·필압 초기화와 키 매핑을 변경하지 않습니다. 원격 버튼은 해당 펜의 구분 가능한 1·2·3회 신호만 별도로 읽고, 스타일러스 펜 설정에서 사용자가 직접 지정한 동작에 연결합니다.\n\n정식 R8에서 설치를 시작하세요. 기존 SB22 또는 ZUI 버튼 시험판을 사용 중이면 먼저 정식 R8로 돌아가 필기·필압이 정상인지 확인하세요. 설치 후 부팅 10분 안에 삼성노트에서 필기와 필압을 확인한 다음, 설정 → 스타일러스 펜에서 사용자 지정 버튼 동작을 켜고 배정해 화면에서 떨어진 상태의 1·2·3회 클릭을 몇 초 간격으로 시험하세요. 10분이 지나면 수신 프로그램이 종료되며, 다시 시험하려면 재부팅하세요.\n\n실물 펜 동작은 아직 미검증입니다. 이상 시 더 시험하지 말고 정식 저장소에서 R8(v20)을 다시 설치하세요. 사용자 데이터 초기화는 필요하지 않습니다.",
+      "manual_only": true
+    },
+    {
       "version_code": -6,
       "version_name": "R8 SB22: 612B 기존 입력 보존 (수동 시험·1회 부팅)",
       "release_date": "2026-12-11",
