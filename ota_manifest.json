@@ -1,25 +1,25 @@
 {
   "latest_version_code": -4,
-  "latest_version_name": "OTA App Bluetooth Log Sharing · One UI (Manual Test)",
+  "latest_version_name": "OTA App Remote Pen Diagnostics (Manual Test)",
   "release_date": "2026-12-11",
   "releases": [
     {
       "version_code": -4,
-      "version_name": "OTA App Bluetooth Log Sharing · One UI (Manual Test)",
+      "version_name": "OTA App Remote Pen Diagnostics (Manual Test)",
       "release_date": "2026-12-11",
-      "file_name": "TB371FC_OneUI9.0_FotaAgent_Bluetooth_Log_Share_OneUI_ManualTest_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-ota-app-bluetooth-log-share-2/TB371FC_OneUI9.0_FotaAgent_Bluetooth_Log_Share_OneUI_ManualTest_OTA.zip",
-      "sha256": "54b3377b3a1999e1cfce5a75eb767df86d2f4a38493c8ec324f4ee4deca8cfa7",
-      "size_bytes": 990052,
-      "changelog": "One UI 버그 리포트 ZIP의 블루투스 원본 로그 경로를 추가로 확인합니다. 원본이 없으면 요약만 포함된다고 표시합니다. 개발자 옵션에서 보고서를 만든 뒤 완료 알림의 공유 → 버그 리포트 / 문의를 선택하세요. 전체 보고서나 스크린샷은 전송하지 않으며 펌웨어 OTA 버전은 그대로입니다.",
+      "file_name": "TB371FC_OneUI9.0_FotaAgent_Remote_Pen_Diagnostics_ManualTest_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-ota-app-pen-remote-diagnostics-1/TB371FC_OneUI9.0_FotaAgent_Remote_Pen_Diagnostics_ManualTest_OTA.zip",
+      "sha256": "36699f23b49803bfc5a6c0de9e36d81dbf8966502255f0ef0db931d81907f298",
+      "size_bytes": 1000631,
+      "changelog": "OTA 앱의 버그 리포트 → 펜 진단에 ‘원격 버튼 진단’을 추가했습니다. 펜을 연결한 상태에서 화면 멀리서 버튼을 1·2·3회 순서대로 누르고 결과를 첨부하세요. 블루투스 채널 정보와 펜 키만 확인하며, 별도 펜 앱 패치는 필요 없습니다. 전송 전까지 업로드하지 않습니다. 기존 근접 펜 진단과 버그 리포트 공유도 유지됩니다.",
       "changelog_i18n": {
-        "ko": "One UI 버그 리포트 ZIP의 블루투스 원본 로그 경로를 추가로 확인합니다. 원본이 없으면 요약만 포함된다고 표시합니다. 개발자 옵션에서 보고서를 만든 뒤 완료 알림의 공유 → 버그 리포트 / 문의를 선택하세요. 전체 보고서나 스크린샷은 전송하지 않으며 펌웨어 OTA 버전은 그대로입니다.",
-        "en": "Checks additional One UI paths for the original Bluetooth HCI log in a system bug report. If the original is absent, the app clearly labels the attachment as summary-only. Open the bug report completion notification and choose Share → Bug report / Contact. The full report and screenshots are not sent, and the firmware OTA version does not change.",
-        "ja": "One UI のバグレポートで Bluetooth の元の HCI ログを探す場所を追加しました。元のログがない場合は概要のみと表示します。完了通知から「共有 → バグ報告／問い合わせ」を選択してください。レポート全体やスクリーンショットは送信せず、ファームウェアの OTA バージョンは変わりません。",
-        "zh-CN": "新增对 One UI 错误报告中蓝牙 HCI 原始日志路径的检查。未找到原始日志时会标注仅附加摘要。请从报告完成通知选择“分享 → 错误报告／咨询”。不会发送完整报告或截图，也不会更改固件 OTA 版本。",
-        "zh-TW": "新增檢查 One UI 錯誤回報中的藍牙 HCI 原始記錄路徑。若找不到原始記錄，會標示僅附加摘要。請從回報完成通知選擇「分享 → 錯誤回報／詢問」。不會傳送完整回報或螢幕截圖，也不會變更韌體 OTA 版本。",
-        "vi": "Kiểm tra thêm các vị trí chứa nhật ký HCI Bluetooth gốc trong báo cáo lỗi One UI. Nếu không tìm thấy nhật ký gốc, ứng dụng sẽ ghi rõ rằng chỉ có bản tóm tắt. Mở thông báo hoàn tất và chọn Chia sẻ → Báo cáo lỗi / Liên hệ. Không gửi toàn bộ báo cáo hay ảnh chụp màn hình và không đổi phiên bản OTA của firmware.",
-        "ru": "Добавлена проверка путей к исходному журналу Bluetooth HCI в отчёте об ошибке One UI. Если исходного журнала нет, приложение укажет, что доступна только сводка. В уведомлении о завершении выберите «Поделиться → Отчёт об ошибке / Связаться». Отчёт целиком и снимки экрана не отправляются, версия прошивки OTA не меняется."
+        "ko": "OTA 앱의 버그 리포트 → 펜 진단에 ‘원격 버튼 진단’을 추가했습니다. 펜을 연결한 상태에서 화면 멀리서 버튼을 1·2·3회 순서대로 누르고 결과를 첨부하세요. 블루투스 채널 정보와 펜 키만 확인하며, 별도 펜 앱 패치는 필요 없습니다. 전송 전까지 업로드하지 않습니다. 기존 근접 펜 진단과 버그 리포트 공유도 유지됩니다.",
+        "en": "Adds Remote button diagnostics under Bug report → Pen diagnostics in the OTA app. With the pen connected, press its button once, twice, and three times away from the screen, then attach the results. It checks Bluetooth channel metadata and pen keys only and does not need a separate Pen Companion patch. Nothing is uploaded until you tap Send. Existing near-screen diagnostics and report sharing remain available.",
+        "ja": "OTA アプリの「バグ報告 → ペン診断」にリモートボタン診断を追加しました。ペンを接続し、画面から離れて1回、2回、3回押した後、結果を添付してください。Bluetooth チャンネル情報とボタン入力のみを確認します。別のペンアプリ更新は不要で、送信ボタンを押すまでアップロードされません。",
+        "zh-CN": "在 OTA 应用的“错误报告 → 触控笔诊断”中添加遥控按钮诊断。连接触控笔后，将笔远离屏幕，依次按一下、两下、三下，再附加结果。仅检查蓝牙通道信息和触控笔按键，无需单独更新触控笔应用，点击发送前不会上传。",
+        "zh-TW": "在 OTA 應用程式的「錯誤回報 → 觸控筆診斷」新增遙控按鈕診斷。連線後將筆遠離螢幕，依序按一下、兩下、三下，再附加結果。只檢查藍牙通道資訊與觸控筆按鍵，無須獨立更新觸控筆程式，按下傳送前不會上傳。",
+        "vi": "Thêm chẩn đoán nút từ xa trong Báo cáo lỗi → Chẩn đoán bút của ứng dụng OTA. Khi bút đã kết nối, giữ xa màn hình rồi nhấn nút một, hai và ba lần trước khi đính kèm kết quả. Chỉ kiểm tra thông tin kênh Bluetooth và nút bút, không cần cập nhật ứng dụng bút riêng và không tải lên trước khi nhấn Gửi.",
+        "ru": "В приложении OTA добавлена диагностика удалённой кнопки в меню «Отчёт об ошибке → Диагностика пера». Подключите перо, отведите его от экрана, нажмите кнопку один, два и три раза, затем прикрепите результат. Проверяются только параметры канала Bluetooth и клавиши пера. Обновлять отдельное приложение пера не нужно, данные отправляются только после нажатия «Отправить»."
       },
       "manual_only": true
     },
