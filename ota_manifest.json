@@ -24,6 +24,17 @@
       "manual_only": true
     },
     {
+      "version_code": -5,
+      "version_name": "R8 SB22: 612B 펜 버튼 (수동 시험·1회 부팅)",
+      "release_date": "2026-12-11",
+      "file_name": "TB371FC_R8_SB22_612B_OneBoot_ManualTest_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r8-sb22-612b-oneboot/TB371FC_R8_SB22_612B_OneBoot_ManualTest_OTA.zip",
+      "sha256": "142c749049ffc357ed19200e33c2851e4150faf18262970adf1c6bd1e5726dae",
+      "size_bytes": 366545,
+      "changelog": "정식 R8(v20) + 17EF:612B 전용. 자동 업데이트가 아닌 버전 선택으로만 설치하세요.\n설치가 끝나면 추가 재부팅 없이 펜을 한 번 연결 해제했다 다시 연결한 뒤, OTA 버그 리포트 → 펜 진단 → 원격 버튼 진단에서 화면과 떨어진 상태로 1회·2회·3회 클릭을 각각 몇 초 간격으로 시험하세요.\n기대 결과는 F13/F14/F15(326/327/328)입니다. 순정 R8 설치기 자체는 시험 부팅 중 복원되며, 한 번 더 재부팅하면 시험 매핑이 해제됩니다. 기존 One UI/ZUI 메뉴, 펜 앱, 미디어 및 설치 버전은 바꾸지 않습니다. 실물 입력 검증 대기 중입니다.",
+      "manual_only": true
+    },
+    {
       "version_code": 15,
       "version_name": "R7.6 Official Restore (v15)",
       "release_date": "2026-12-11",
