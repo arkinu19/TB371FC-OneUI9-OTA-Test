@@ -129,6 +129,26 @@
         "ru": "Только для устройств с установленной v19. Удаляет изменение звука DP и возвращает установленную версию к v18. После установки перезагрузите устройство."
       },
       "manual_only": true
+    },
+    {
+      "version_code": -3,
+      "version_name": "Pen Companion 100% Floating Menu (Manual Test)",
+      "release_date": "2026-12-11",
+      "file_name": "TB371FC_OneUI9.0_Pen_Companion_100pct_Floating_Menu_ManualTest_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-pen-companion-full-battery-1/TB371FC_OneUI9.0_Pen_Companion_100pct_Floating_Menu_ManualTest_OTA.zip",
+      "sha256": "5381262cb78979efa7fb531e157e8eb396f40826ac166b7337c819550b7b9916",
+      "size_bytes": 226525,
+      "changelog": "펜 앱 v1.15 수동 시험판입니다. 펜이 100%여도 뒷면에서 떼어 연결된 상태라면 ‘사용 중’과 플로팅 메뉴가 유지됩니다. 충전 중이거나 연결이 끊기면 메뉴가 숨습니다. 설치 후 재부팅하고 100%에서 펜을 떼어 확인해 주세요. OTA 버전 번호는 바뀌지 않습니다.",
+      "changelog_i18n": {
+        "ko": "펜 앱 v1.15 수동 시험판입니다. 펜이 100%여도 뒷면에서 떼어 연결된 상태라면 ‘사용 중’과 플로팅 메뉴가 유지됩니다. 충전 중이거나 연결이 끊기면 메뉴가 숨습니다. 설치 후 재부팅하고 100%에서 펜을 떼어 확인해 주세요. OTA 버전 번호는 바뀌지 않습니다.",
+        "en": "Manual test for Pen Companion v1.15. When a fully charged pen is undocked and connected, it stays “In use” and the floating menu remains visible. The menu stays hidden while charging or disconnected. Reboot after installing and try undocking at 100%. Your installed OTA version does not change.",
+        "ja": "ペンアプリ v1.15 の手動テストです。満充電でも背面から外して接続中なら「使用中」と表示し、フローティングメニューを維持します。充電中または未接続ではメニューを非表示にします。適用後に再起動し、残量 100% でペンを外して確認してください。OTA のバージョン番号は変わりません。",
+        "zh-CN": "Pen Companion v1.15 手动测试版。触控笔充满后，只要从背面取下且保持连接，就会显示“使用中”并保留悬浮菜单。充电或断开时不显示菜单。安装后重启，并在电量 100% 时取下笔测试。OTA 版本号不变。",
+        "zh-TW": "Pen Companion v1.15 手動測試版。觸控筆充飽後，只要從背面取下且保持連線，就會顯示「使用中」並保留浮動選單。充電中或中斷連線時不顯示選單。安裝後重新啟動，並在電量 100% 時取下筆測試。OTA 版本號不變。",
+        "vi": "Bản thử nghiệm cài thủ công cho Pen Companion v1.15. Khi bút đã sạc 100% được tháo ra mà vẫn kết nối, trạng thái “Đang sử dụng” và menu nổi vẫn hiển thị. Menu ẩn khi đang sạc hoặc mất kết nối. Hãy khởi động lại sau khi cài và tháo bút ở mức 100% để kiểm tra. Phiên bản OTA không đổi.",
+        "ru": "Ручной тест Pen Companion v1.15. Если полностью заряженный стилус снят с задней панели и подключён, сохраняются статус «Используется» и плавающее меню. При зарядке или отключении меню скрыто. После установки перезагрузите устройство и снимите стилус при 100%. Номер OTA не изменится."
+      },
+      "manual_only": true
     }
   ]
 }
