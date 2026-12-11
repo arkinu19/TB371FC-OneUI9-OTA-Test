@@ -24,6 +24,17 @@
       "manual_only": true
     },
     {
+      "version_code": -6,
+      "version_name": "R8 SB22: 612B 기존 입력 보존 (수동 시험·1회 부팅)",
+      "release_date": "2026-12-11",
+      "file_name": "TB371FC_R8_SB22_612B_Preserve_OneBoot_LocalQA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r8-sb22-612b-preserve-oneboot/TB371FC_R8_SB22_612B_Preserve_OneBoot_LocalQA.zip",
+      "sha256": "ef28da278c68ed41bbc66e28d21357278a7d207d476fd3e606397cbcf8d7dfb6",
+      "size_bytes": 371790,
+      "changelog": "정식 R8(v20)과 17EF:612B 전용 수동 시험판입니다. 기존 입력 매핑을 그대로 두고 펜 1·2·3회 동작에 해당하는 항목만 추가합니다. 기존 SB22 시험판과 구분해 ‘612B 기존 입력 보존’ 항목을 골라 주세요.\n설치 후 추가 재부팅 전에 펜을 재연결하고, 먼저 삼성노트 필기와 기존 펜 버튼·지우개가 이전처럼 동작하는지 확인하세요. 이후 원거리에서 1·2·3회 버튼을 몇 초 간격으로 시험하고, 필요하면 OTA 버그 리포트 → 펜 진단 → 원격 버튼 진단을 보내 주세요. 기대 코드는 각각 326·327·328입니다.\n실물 펜은 아직 검증하지 않았습니다. 펜 입력이 불안정하면 추가 시험을 중단하고 한 번 더 재부팅하세요. 이 시험 매핑은 해당 부팅에만 적용되며, 정식 버전과 OTA·펜 앱은 바꾸지 않습니다.",
+      "manual_only": true
+    },
+    {
       "version_code": -5,
       "version_name": "R8 SB22: 612B 펜 버튼 (수동 시험·1회 부팅)",
       "release_date": "2026-12-11",
