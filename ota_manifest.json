@@ -1,45 +1,27 @@
 {
-  "latest_version_code": 18,
-  "latest_version_name": "R7.6 HDMI Diagnostic (v18)",
+  "latest_version_code": -4,
+  "latest_version_name": "OTA App Bluetooth Log Sharing (Manual Test)",
   "release_date": "2026-12-11",
   "releases": [
     {
-      "version_code": 18,
-      "version_name": "R7.6 HDMI Diagnostic (v18)",
+      "version_code": -4,
+      "version_name": "OTA App Bluetooth Log Sharing (Manual Test)",
       "release_date": "2026-12-11",
-      "file_name": "TB371FC_OneUI9.0_R7.6_HDMI_Diagnostic_v18_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v18/TB371FC_OneUI9.0_R7.6_HDMI_Diagnostic_v18_OTA.zip",
-      "sha256": "81aa426a44aa866321c671ff84c0cae59b84cb52ece611eca4d7b62dbdec8282",
-      "size_bytes": 229941,
-      "changelog": "HDMI 진단 전용 테스트입니다. v17과 같은 오디오 정책을 유지하며 버그 리포트에 진단 로그만 추가합니다. 설치 후 재부팅하고 USB-C→HDMI를 연결한 상태에서 DeX 소리 스위치를 시험한 뒤, 케이블을 빼지 말고 같은 티켓에 로그 포함으로 답장해 주세요. 소리 수정을 포함하지 않습니다.",
+      "file_name": "TB371FC_OneUI9.0_FotaAgent_Bluetooth_Log_Share_ManualTest_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-ota-app-bluetooth-log-share-1/TB371FC_OneUI9.0_FotaAgent_Bluetooth_Log_Share_ManualTest_OTA.zip",
+      "sha256": "d08763ae085c00b5a319aa90fc4af9b729135ac2108cb2c25b08f6251a40d045",
+      "size_bytes": 988772,
+      "changelog": "OTA 앱의 블루투스 로그 공유 기능만 시험합니다. 개발자 옵션에서 만든 버그 리포트의 완료 알림에서 공유 → 버그 리포트 / 문의를 선택하세요. 앱은 블루투스 원본 또는 요약만 꺼내며, 기존 티켓을 선택하고 전송을 눌러야 업로드합니다. 전체 보고서는 전송하지 않습니다. 펌웨어 OTA 버전은 바뀌지 않습니다.",
       "changelog_i18n": {
-        "ko": "HDMI 진단 전용 테스트입니다. v17과 같은 오디오 정책을 유지하며 버그 리포트에 진단 로그만 추가합니다. 설치 후 재부팅하고 USB-C→HDMI를 연결한 상태에서 DeX 소리 스위치를 시험한 뒤, 케이블을 빼지 말고 같은 티켓에 로그 포함으로 답장해 주세요. 소리 수정을 포함하지 않습니다.",
-        "en": "Diagnostic-only HDMI test. Keeps the v17 audio policy and adds HDMI details to attached bug reports. Reboot, connect the USB-C to HDMI adapter, try the DeX audio switch, and reply with logs in the same ticket before unplugging. This is not an audio fix.",
-        "ja": "HDMI 診断専用テストです。v17 の音声設定はそのままに、バグ報告に診断情報を追加します。再起動後に USB-C→HDMI を接続し、DeX の音声スイッチを試して、ケーブルを抜く前に同じチケットへログ付きで返信してください。音声の修正は含みません。",
-        "zh-CN": "这是 HDMI 诊断测试，保留 v17 音频策略，仅向错误报告添加诊断信息。重启后连接 USB-C 转 HDMI，试用 DeX 音频开关，并在拔线前在原工单附带日志回复。本版本不修复声音。",
-        "zh-TW": "這是 HDMI 診斷測試，保留 v17 音訊政策，只在錯誤回報中加入診斷資訊。重新啟動後接上 USB-C 轉 HDMI，試用 DeX 音訊開關，拔線前在原工單附上記錄回覆。本版本不修復聲音。",
-        "vi": "Bản thử nghiệm chỉ để chẩn đoán HDMI. Giữ nguyên chính sách âm thanh v17 và bổ sung thông tin vào báo cáo lỗi có đính kèm nhật ký. Sau khi khởi động lại, kết nối USB-C sang HDMI, thử bật âm thanh DeX rồi trả lời trong cùng phiếu hỗ trợ kèm nhật ký trước khi rút cáp. Đây chưa phải bản sửa âm thanh.",
-        "ru": "Тест предназначен только для диагностики HDMI. Он сохраняет аудиополитику v17 и добавляет диагностику в отчёты с журналами. Перезагрузите устройство, подключите USB-C–HDMI, проверьте переключатель звука DeX и отправьте журналы в том же обращении до отключения кабеля. Это не исправление звука."
-      }
-    },
-    {
-      "version_code": 17,
-      "version_name": "R7.6 HDMI Test (v17)",
-      "release_date": "2026-12-11",
-      "file_name": "TB371FC_OneUI9.0_R7.6_HDMI_Test_v17_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v17/TB371FC_OneUI9.0_R7.6_HDMI_Test_v17_OTA.zip",
-      "sha256": "dc128a0650f395f2e02302b829bbec8aa37f5df59ad756e6e020bb9a2e82760f",
-      "size_bytes": 5118,
-      "changelog": "DeX 유선 HDMI의 48 kHz 스테레오 PCM 출력 경로만 복구한 시험 빌드입니다. 모니터 실제 재생은 아직 검증하지 않았습니다. 정식 채널로 복귀하려면 버전 선택 설치에서 R7.6 Official Restore (v15)를 설치한 뒤 공식 저장소로 바꾸세요.",
-      "changelog_i18n": {
-        "ko": "DeX 유선 HDMI의 48 kHz 스테레오 PCM 출력 경로만 복구한 시험 빌드입니다. 모니터 실제 재생은 아직 검증하지 않았습니다. 정식 채널로 복귀하려면 버전 선택 설치에서 R7.6 Official Restore (v15)를 설치한 뒤 공식 저장소로 바꾸세요.",
-        "en": "Test build that restores only the wired DeX HDMI 48 kHz stereo PCM route. Playback on a monitor has not been verified. To return to stable, install R7.6 Official Restore (v15) from the version picker, then select the official repository.",
-        "ja": "有線 DeX の HDMI 48 kHz ステレオ PCM 出力経路のみを復旧するテストビルドです。モニターでの実際の再生は未検証です。正式版に戻すには、バージョン選択から R7.6 Official Restore (v15) をインストールし、公式リポジトリに切り替えてください。",
-        "zh-CN": "此测试版仅恢复有线 DeX 的 HDMI 48 kHz 立体声 PCM 输出路径，尚未验证显示器实际播放。要返回正式版，请在版本列表中安装 R7.6 Official Restore (v15)，再切换到官方仓库。",
-        "zh-TW": "此測試版僅恢復有線 DeX 的 HDMI 48 kHz 立體聲 PCM 輸出路徑，尚未驗證螢幕實際播放。若要回到正式版，請在版本清單中安裝 R7.6 Official Restore (v15)，再切換至官方儲存庫。",
-        "vi": "Bản thử nghiệm chỉ khôi phục đường xuất âm thanh PCM stereo 48 kHz qua HDMI cho DeX có dây. Chưa xác minh phát âm thanh trên màn hình. Để quay lại bản ổn định, hãy cài R7.6 Official Restore (v15) từ danh sách phiên bản, rồi chuyển sang kho chính thức.",
-        "ru": "Тестовая сборка восстанавливает только вывод стереозвука PCM 48 кГц по HDMI в проводном режиме DeX. Воспроизведение на мониторе ещё не проверено. Для возврата к стабильной версии установите R7.6 Official Restore (v15) из списка версий, затем переключитесь на официальный репозиторий."
-      }
+        "ko": "OTA 앱의 블루투스 로그 공유 기능만 시험합니다. 개발자 옵션에서 만든 버그 리포트의 완료 알림에서 공유 → 버그 리포트 / 문의를 선택하세요. 앱은 블루투스 원본 또는 요약만 꺼내며, 기존 티켓을 선택하고 전송을 눌러야 업로드합니다. 전체 보고서는 전송하지 않습니다. 펌웨어 OTA 버전은 바뀌지 않습니다.",
+        "en": "Manual OTA app test for sharing Bluetooth logs. Open the completion notification for a Developer options bug report and choose Share → Bug report / Contact. The app extracts only the Bluetooth log or summary and sends it only after you select an existing ticket and tap Send. The full report is not sent. Your firmware OTA version does not change.",
+        "ja": "OTA アプリの Bluetooth ログ共有機能の手動テストです。開発者向けオプションで作成したバグレポートの完了通知から、共有 → バグ報告／問い合わせを選択します。Bluetooth ログまたは概要だけを抽出し、既存の問い合わせと送信を選んだ場合にだけ送信します。レポート全体は送信せず、ファームウェアの OTA バージョンも変わりません。",
+        "zh-CN": "OTA 应用蓝牙日志共享的手动测试。请打开开发者选项生成的错误报告完成通知，选择分享 → 错误报告／咨询。应用只提取蓝牙原始日志或摘要，选择现有工单并点击发送后才上传，不会发送完整报告或更改固件 OTA 版本。",
+        "zh-TW": "OTA 應用程式藍牙記錄分享的手動測試。請開啟開發人員選項產生的錯誤回報完成通知，再選擇分享 → 錯誤回報／詢問。程式只擷取藍牙原始記錄或摘要，選擇現有工單並按下傳送才會上傳。不會傳送完整報告，也不會變更韌體 OTA 版本。",
+        "vi": "Bản thử nghiệm cài thủ công cho tính năng chia sẻ nhật ký Bluetooth của ứng dụng OTA. Mở thông báo hoàn tất báo cáo lỗi từ Tùy chọn nhà phát triển và chọn Chia sẻ → Báo cáo lỗi / Liên hệ. Ứng dụng chỉ trích nhật ký Bluetooth hoặc bản tóm tắt và chỉ tải lên khi bạn chọn phiếu có sẵn rồi nhấn Gửi. Không gửi toàn bộ báo cáo và không đổi phiên bản OTA của firmware.",
+        "ru": "Ручной тест передачи журналов Bluetooth в приложении OTA. Откройте уведомление о готовности отчёта из настроек разработчика и выберите «Поделиться → Отчёт об ошибке / Связаться». Приложение извлекает только журнал Bluetooth или сводку и отправляет их после выбора существующего обращения и нажатия «Отправить». Весь отчёт не отправляется, версия прошивки OTA не меняется."
+      },
+      "manual_only": true
     },
     {
       "version_code": 15,
@@ -59,96 +41,6 @@
         "vi": "Khôi phục các tệp của bản chính thức R7.6 (v15) và chính sách âm thanh trước khi thử nghiệm. Sau khi cài đặt, hãy chọn kho chính thức.",
         "ru": "Восстанавливает файлы официальной версии R7.6 (v15) и исходную конфигурацию звука. После установки выберите официальный репозиторий."
       }
-    },
-    {
-      "version_code": 13,
-      "version_name": "R7.6-Test",
-      "release_date": "2026-12-10",
-      "file_name": "TB371FC_OneUI9.0_R7.6_Test_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v13/TB371FC_OneUI9.0_R7.6_Test_OTA.zip",
-      "sha256": "d92c6cda32897499582429fbe94d92494d74f6e1edae0539368757563c21384a",
-      "size_bytes": 70875895,
-      "changelog": "[TB371FC One UI 9.0 R7.6-Test (삼성노트 손가락 그리기 테스트 빌드)]\n\n1. 삼성노트 '손가락으로 그리기 켜기/끄기' 메뉴 활성화\n   - framework.jar(SemFloatingFeature)에서 삼성노트(com.samsung.android.app.notes)에 한해 SEC_FLOATING_FEATURE_FRAMEWORK_CONFIG_SPEN_VERSION=72를 반환하도록 패치했습니다.\n   - 순정 삼성노트 APK를 수정하지 않으므로 기존 설치/미설치 및 스토어 업데이트와 무관하게 자동 적용됩니다.\n\n2. R7.5의 모든 수정사항 포함 (잠금화면 변경 -38 수정, 카메라 동영상 전환/스테레오 녹음 수정, 업데이트 앱 커피주기 버튼)"
-    },
-    {
-      "version_code": -1,
-      "version_name": "Samsung Notes Pen Button (Manual Test)",
-      "manual_only": true,
-      "release_date": "2026-12-11",
-      "file_name": "TB371FC_OneUI9.0_SamsungNotes_PenButton_ManualTest_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-samsung-notes-pen-button-1/TB371FC_OneUI9.0_SamsungNotes_PenButton_ManualTest_OTA.zip",
-      "sha256": "d67a3fe0c9d283a2c90931830c31bbd09200c45b5556596bb5c9d709a3803281",
-      "size_bytes": 21401197,
-      "changelog": "삼성노트에서 TB371FC 내장 NVT 펜의 버튼을 누른 채 획을 시작하면 지우개로 동작하도록 시험하는 단독 패치입니다. 버튼을 떼고 그리는 다음 획은 필기로 돌아와야 합니다. 정식 R7.6 기준 프레임워크 위에만 적용하세요. OTA 버전 번호는 바뀌지 않습니다. 실기 펜 동작은 아직 미검증입니다.",
-      "changelog_i18n": {
-        "ko": "삼성노트에서 TB371FC 내장 NVT 펜의 버튼을 누른 채 획을 시작하면 지우개로 동작하도록 시험하는 단독 패치입니다. 버튼을 떼고 그리는 다음 획은 필기로 돌아와야 합니다. 정식 R7.6 기준 프레임워크 위에만 적용하세요. OTA 버전 번호는 바뀌지 않습니다. 실기 펜 동작은 아직 미검증입니다.",
-        "en": "Manual test patch for the built-in TB371FC NVT pen in Samsung Notes. Hold the button before starting a stroke to erase; the next stroke after release should write. Use only with the matching R7.6 base. The installed OTA version number is unchanged. Physical pen behavior is unverified.",
-        "ja": "Samsung Notes 向けの TB371FC 内蔵 NVT ペンのボタンテストです。ボタンを押したまま書き始めると消しゴムになり、離した後の次の線は筆記に戻ります。同じ R7.6 ベースでのみ使用してください。OTA のバージョン番号は変わりません。実機動作は未検証です。",
-        "zh-CN": "三星笔记内置 NVT 触控笔按钮测试，仅适用于 TB371FC。按住按钮开始划线以擦除，松开后下一笔应恢复书写。仅适用于相同的 R7.6 基础版本。不会更改 OTA 版本号，实机效果尚未验证。",
-        "zh-TW": "三星筆記內建 NVT 觸控筆按鈕測試，僅適用 TB371FC。按住按鈕開始畫線可擦除，放開後的下一筆應恢復書寫。僅適用相同的 R7.6 基礎版本。不會更改 OTA 版本號，實機效果尚未驗證。",
-        "vi": "Bản thử nghiệm thủ công cho nút bút NVT tích hợp của TB371FC trong Samsung Notes. Giữ nút trước khi vẽ nét để tẩy; nét tiếp theo sau khi thả nút sẽ viết bình thường. Chỉ dùng với cùng bản nền R7.6. Số phiên bản OTA không thay đổi; chưa xác minh trên bút thật.",
-        "ru": "Ручной тест кнопки встроенного пера NVT на TB371FC в Samsung Notes. Удерживайте кнопку перед началом штриха для стирания; следующий штрих после отпускания должен снова писать. Используйте только с соответствующей базой R7.6. Номер версии OTA не меняется; работа с физическим пером не проверена."
-      }
-    },
-    {
-      "version_code": 19,
-      "version_name": "R7.6 DeX DP Audio (v19)",
-      "release_date": "2026-12-11",
-      "file_name": "TB371FC_OneUI9.0_R7.6_DeX_DP_Audio_v19_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v19/TB371FC_OneUI9.0_R7.6_DeX_DP_Audio_v19_OTA.zip",
-      "sha256": "d8ef53828a88fc4026b27d8dad589405f48d21736743ef2bab86d6ffd0eb1fe7",
-      "size_bytes": 13462305,
-      "changelog": "TB371FC R7.6 전용 수동 시험판입니다. v18 진단은 유지하고 DP 오디오 연결·분리 신호를 Android에 전달합니다. 설치 후 재부팅하고 HDMI 모니터에서 소리가 나오는지, 케이블을 빼면 내장 스피커로 돌아오는지 확인해 주세요. 실패하면 케이블을 연결한 채 같은 티켓에 로그를 첨부해 주세요. 원복은 이 릴리스의 v18 원복 항목을 선택하세요.",
-      "changelog_i18n": {
-        "ko": "TB371FC R7.6 전용 수동 시험판입니다. v18 진단은 유지하고 DP 오디오 연결·분리 신호를 Android에 전달합니다. 설치 후 재부팅하고 HDMI 모니터에서 소리가 나오는지, 케이블을 빼면 내장 스피커로 돌아오는지 확인해 주세요. 실패하면 케이블을 연결한 채 같은 티켓에 로그를 첨부해 주세요. 원복은 이 릴리스의 v18 원복 항목을 선택하세요.",
-        "en": "Manual test for TB371FC R7.6 only. Keeps v18 diagnostics and passes real DP audio connection and disconnection events to Android. Reboot, check that audio plays through the HDMI monitor, then unplug and check that the built-in speakers resume. If it fails, attach logs to the same ticket with the cable still connected. Use the v18 rollback entry to revert.",
-        "ja": "TB371FC R7.6 専用の手動テストです。v18 の診断を維持し、DP 音声の接続・切断を Android に通知します。再起動後、HDMI モニターから音が出るか、ケーブルを抜いた後に内蔵スピーカーに戻るかを確認してください。失敗したら、ケーブルを挿したまま同じチケットにログを添付してください。元に戻すには v18 復元項目を選んでください。",
-        "zh-CN": "仅供 TB371FC R7.6 手动测试。保留 v18 诊断，并将 DP 音频连接和断开状态报告给 Android。重启后确认 HDMI 显示器能否播放声音，再拔线确认声音能否切回内置扬声器。若失败，请保持连接，并在原工单附上日志。请选择 v18 回退项还原。",
-        "zh-TW": "僅供 TB371FC R7.6 手動測試。保留 v18 診斷，並將 DP 音訊連線及中斷狀態回報給 Android。重新啟動後，請確認 HDMI 螢幕是否有聲音，拔線後是否切回內建喇叭。若失敗，請保持連線並在原工單附上記錄。若要還原，請選擇 v18 還原項目。",
-        "vi": "Bản thử nghiệm cài thủ công dành riêng cho TB371FC R7.6. Giữ chẩn đoán v18 và báo cho Android khi âm thanh DP được kết nối hoặc ngắt. Khởi động lại, kiểm tra âm thanh qua màn hình HDMI, rồi rút cáp và xem loa tích hợp có phát lại không. Nếu lỗi, giữ cáp kết nối và đính kèm nhật ký vào phiếu hỗ trợ cũ. Chọn mục khôi phục v18 để quay lại.",
-        "ru": "Ручной тест только для TB371FC R7.6. Сохраняет диагностику v18 и передаёт Android события подключения и отключения звука DP. Перезагрузите устройство, проверьте звук на мониторе HDMI, затем отсоедините кабель и проверьте встроенные динамики. При сбое приложите журналы в том же обращении, не отсоединяя кабель. Для отмены выберите откат до v18."
-      },
-      "manual_only": true
-    },
-    {
-      "version_code": -2,
-      "version_name": "DeX DP Audio Rollback (back to v18)",
-      "release_date": "2026-12-11",
-      "file_name": "TB371FC_OneUI9.0_DeX_DP_Audio_Rollback_to_v18_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v19/TB371FC_OneUI9.0_DeX_DP_Audio_Rollback_to_v18_OTA.zip",
-      "sha256": "3b48e5c4b13860d945528b2dd62fd01a2941e1e279cf7774510d9af0b04474ad",
-      "size_bytes": 12482386,
-      "changelog": "v19를 설치한 경우에만 사용하세요. DP 오디오 변경을 제거하고 설치 버전을 v18로 되돌립니다. 설치 후 재부팅하세요.",
-      "changelog_i18n": {
-        "ko": "v19를 설치한 경우에만 사용하세요. DP 오디오 변경을 제거하고 설치 버전을 v18로 되돌립니다. 설치 후 재부팅하세요.",
-        "en": "Use only after installing v19. Removes the DP audio change and restores the installed version to v18. Reboot after installation.",
-        "ja": "v19 を適用した端末専用です。DP 音声の変更を取り除き、インストール済みのバージョンを v18 に戻します。適用後に再起動してください。",
-        "zh-CN": "仅在安装 v19 后使用。移除 DP 音频改动，将已安装版本恢复到 v18。安装后请重启。",
-        "zh-TW": "僅在安裝 v19 後使用。移除 DP 音訊變更，將已安裝版本還原至 v18。安裝後請重新啟動。",
-        "vi": "Chỉ dùng sau khi cài v19. Gỡ thay đổi âm thanh DP và đưa phiên bản đã cài về v18. Khởi động lại sau khi cài.",
-        "ru": "Только для устройств с установленной v19. Удаляет изменение звука DP и возвращает установленную версию к v18. После установки перезагрузите устройство."
-      },
-      "manual_only": true
-    },
-    {
-      "version_code": -3,
-      "version_name": "Pen Companion 100% Floating Menu (Manual Test)",
-      "release_date": "2026-12-11",
-      "file_name": "TB371FC_OneUI9.0_Pen_Companion_100pct_Floating_Menu_ManualTest_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-pen-companion-full-battery-1/TB371FC_OneUI9.0_Pen_Companion_100pct_Floating_Menu_ManualTest_OTA.zip",
-      "sha256": "5381262cb78979efa7fb531e157e8eb396f40826ac166b7337c819550b7b9916",
-      "size_bytes": 226525,
-      "changelog": "펜 앱 v1.15 수동 시험판입니다. 펜이 100%여도 뒷면에서 떼어 연결된 상태라면 ‘사용 중’과 플로팅 메뉴가 유지됩니다. 충전 중이거나 연결이 끊기면 메뉴가 숨습니다. 설치 후 재부팅하고 100%에서 펜을 떼어 확인해 주세요. OTA 버전 번호는 바뀌지 않습니다.",
-      "changelog_i18n": {
-        "ko": "펜 앱 v1.15 수동 시험판입니다. 펜이 100%여도 뒷면에서 떼어 연결된 상태라면 ‘사용 중’과 플로팅 메뉴가 유지됩니다. 충전 중이거나 연결이 끊기면 메뉴가 숨습니다. 설치 후 재부팅하고 100%에서 펜을 떼어 확인해 주세요. OTA 버전 번호는 바뀌지 않습니다.",
-        "en": "Manual test for Pen Companion v1.15. When a fully charged pen is undocked and connected, it stays “In use” and the floating menu remains visible. The menu stays hidden while charging or disconnected. Reboot after installing and try undocking at 100%. Your installed OTA version does not change.",
-        "ja": "ペンアプリ v1.15 の手動テストです。満充電でも背面から外して接続中なら「使用中」と表示し、フローティングメニューを維持します。充電中または未接続ではメニューを非表示にします。適用後に再起動し、残量 100% でペンを外して確認してください。OTA のバージョン番号は変わりません。",
-        "zh-CN": "Pen Companion v1.15 手动测试版。触控笔充满后，只要从背面取下且保持连接，就会显示“使用中”并保留悬浮菜单。充电或断开时不显示菜单。安装后重启，并在电量 100% 时取下笔测试。OTA 版本号不变。",
-        "zh-TW": "Pen Companion v1.15 手動測試版。觸控筆充飽後，只要從背面取下且保持連線，就會顯示「使用中」並保留浮動選單。充電中或中斷連線時不顯示選單。安裝後重新啟動，並在電量 100% 時取下筆測試。OTA 版本號不變。",
-        "vi": "Bản thử nghiệm cài thủ công cho Pen Companion v1.15. Khi bút đã sạc 100% được tháo ra mà vẫn kết nối, trạng thái “Đang sử dụng” và menu nổi vẫn hiển thị. Menu ẩn khi đang sạc hoặc mất kết nối. Hãy khởi động lại sau khi cài và tháo bút ở mức 100% để kiểm tra. Phiên bản OTA không đổi.",
-        "ru": "Ручной тест Pen Companion v1.15. Если полностью заряженный стилус снят с задней панели и подключён, сохраняются статус «Используется» и плавающее меню. При зарядке или отключении меню скрыто. После установки перезагрузите устройство и снимите стилус при 100%. Номер OTA не изменится."
-      },
-      "manual_only": true
     }
   ]
 }
