@@ -89,6 +89,46 @@
         "vi": "Bản thử nghiệm thủ công cho nút bút NVT tích hợp của TB371FC trong Samsung Notes. Giữ nút trước khi vẽ nét để tẩy; nét tiếp theo sau khi thả nút sẽ viết bình thường. Chỉ dùng với cùng bản nền R7.6. Số phiên bản OTA không thay đổi; chưa xác minh trên bút thật.",
         "ru": "Ручной тест кнопки встроенного пера NVT на TB371FC в Samsung Notes. Удерживайте кнопку перед началом штриха для стирания; следующий штрих после отпускания должен снова писать. Используйте только с соответствующей базой R7.6. Номер версии OTA не меняется; работа с физическим пером не проверена."
       }
+    },
+    {
+      "version_code": 19,
+      "version_name": "R7.6 DeX DP Audio (v19)",
+      "release_date": "2026-12-11",
+      "file_name": "TB371FC_OneUI9.0_R7.6_DeX_DP_Audio_v19_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v19/TB371FC_OneUI9.0_R7.6_DeX_DP_Audio_v19_OTA.zip",
+      "sha256": "d8ef53828a88fc4026b27d8dad589405f48d21736743ef2bab86d6ffd0eb1fe7",
+      "size_bytes": 13462305,
+      "changelog": "TB371FC R7.6 전용 수동 시험판입니다. v18 진단은 유지하고 DP 오디오 연결·분리 신호를 Android에 전달합니다. 설치 후 재부팅하고 HDMI 모니터에서 소리가 나오는지, 케이블을 빼면 내장 스피커로 돌아오는지 확인해 주세요. 실패하면 케이블을 연결한 채 같은 티켓에 로그를 첨부해 주세요. 원복은 이 릴리스의 v18 원복 항목을 선택하세요.",
+      "changelog_i18n": {
+        "ko": "TB371FC R7.6 전용 수동 시험판입니다. v18 진단은 유지하고 DP 오디오 연결·분리 신호를 Android에 전달합니다. 설치 후 재부팅하고 HDMI 모니터에서 소리가 나오는지, 케이블을 빼면 내장 스피커로 돌아오는지 확인해 주세요. 실패하면 케이블을 연결한 채 같은 티켓에 로그를 첨부해 주세요. 원복은 이 릴리스의 v18 원복 항목을 선택하세요.",
+        "en": "Manual test for TB371FC R7.6 only. Keeps v18 diagnostics and passes real DP audio connection and disconnection events to Android. Reboot, check that audio plays through the HDMI monitor, then unplug and check that the built-in speakers resume. If it fails, attach logs to the same ticket with the cable still connected. Use the v18 rollback entry to revert.",
+        "ja": "TB371FC R7.6 専用の手動テストです。v18 の診断を維持し、DP 音声の接続・切断を Android に通知します。再起動後、HDMI モニターから音が出るか、ケーブルを抜いた後に内蔵スピーカーに戻るかを確認してください。失敗したら、ケーブルを挿したまま同じチケットにログを添付してください。元に戻すには v18 復元項目を選んでください。",
+        "zh-CN": "仅供 TB371FC R7.6 手动测试。保留 v18 诊断，并将 DP 音频连接和断开状态报告给 Android。重启后确认 HDMI 显示器能否播放声音，再拔线确认声音能否切回内置扬声器。若失败，请保持连接，并在原工单附上日志。请选择 v18 回退项还原。",
+        "zh-TW": "僅供 TB371FC R7.6 手動測試。保留 v18 診斷，並將 DP 音訊連線及中斷狀態回報給 Android。重新啟動後，請確認 HDMI 螢幕是否有聲音，拔線後是否切回內建喇叭。若失敗，請保持連線並在原工單附上記錄。若要還原，請選擇 v18 還原項目。",
+        "vi": "Bản thử nghiệm cài thủ công dành riêng cho TB371FC R7.6. Giữ chẩn đoán v18 và báo cho Android khi âm thanh DP được kết nối hoặc ngắt. Khởi động lại, kiểm tra âm thanh qua màn hình HDMI, rồi rút cáp và xem loa tích hợp có phát lại không. Nếu lỗi, giữ cáp kết nối và đính kèm nhật ký vào phiếu hỗ trợ cũ. Chọn mục khôi phục v18 để quay lại.",
+        "ru": "Ручной тест только для TB371FC R7.6. Сохраняет диагностику v18 и передаёт Android события подключения и отключения звука DP. Перезагрузите устройство, проверьте звук на мониторе HDMI, затем отсоедините кабель и проверьте встроенные динамики. При сбое приложите журналы в том же обращении, не отсоединяя кабель. Для отмены выберите откат до v18."
+      },
+      "manual_only": true
+    },
+    {
+      "version_code": -2,
+      "version_name": "DeX DP Audio Rollback (back to v18)",
+      "release_date": "2026-12-11",
+      "file_name": "TB371FC_OneUI9.0_DeX_DP_Audio_Rollback_to_v18_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v19/TB371FC_OneUI9.0_DeX_DP_Audio_Rollback_to_v18_OTA.zip",
+      "sha256": "3b48e5c4b13860d945528b2dd62fd01a2941e1e279cf7774510d9af0b04474ad",
+      "size_bytes": 12482386,
+      "changelog": "v19를 설치한 경우에만 사용하세요. DP 오디오 변경을 제거하고 설치 버전을 v18로 되돌립니다. 설치 후 재부팅하세요.",
+      "changelog_i18n": {
+        "ko": "v19를 설치한 경우에만 사용하세요. DP 오디오 변경을 제거하고 설치 버전을 v18로 되돌립니다. 설치 후 재부팅하세요.",
+        "en": "Use only after installing v19. Removes the DP audio change and restores the installed version to v18. Reboot after installation.",
+        "ja": "v19 を適用した端末専用です。DP 音声の変更を取り除き、インストール済みのバージョンを v18 に戻します。適用後に再起動してください。",
+        "zh-CN": "仅在安装 v19 后使用。移除 DP 音频改动，将已安装版本恢复到 v18。安装后请重启。",
+        "zh-TW": "僅在安裝 v19 後使用。移除 DP 音訊變更，將已安裝版本還原至 v18。安裝後請重新啟動。",
+        "vi": "Chỉ dùng sau khi cài v19. Gỡ thay đổi âm thanh DP và đưa phiên bản đã cài về v18. Khởi động lại sau khi cài.",
+        "ru": "Только для устройств с установленной v19. Удаляет изменение звука DP и возвращает установленную версию к v18. После установки перезагрузите устройство."
+      },
+      "manual_only": true
     }
   ]
 }
