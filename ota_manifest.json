@@ -1,25 +1,25 @@
 {
   "latest_version_code": -4,
-  "latest_version_name": "OTA App Bluetooth Log Sharing (Manual Test)",
+  "latest_version_name": "OTA App Bluetooth Log Sharing · One UI (Manual Test)",
   "release_date": "2026-12-11",
   "releases": [
     {
       "version_code": -4,
-      "version_name": "OTA App Bluetooth Log Sharing (Manual Test)",
+      "version_name": "OTA App Bluetooth Log Sharing · One UI (Manual Test)",
       "release_date": "2026-12-11",
-      "file_name": "TB371FC_OneUI9.0_FotaAgent_Bluetooth_Log_Share_ManualTest_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-ota-app-bluetooth-log-share-1/TB371FC_OneUI9.0_FotaAgent_Bluetooth_Log_Share_ManualTest_OTA.zip",
-      "sha256": "d08763ae085c00b5a319aa90fc4af9b729135ac2108cb2c25b08f6251a40d045",
-      "size_bytes": 988772,
-      "changelog": "OTA 앱의 블루투스 로그 공유 기능만 시험합니다. 개발자 옵션에서 만든 버그 리포트의 완료 알림에서 공유 → 버그 리포트 / 문의를 선택하세요. 앱은 블루투스 원본 또는 요약만 꺼내며, 기존 티켓을 선택하고 전송을 눌러야 업로드합니다. 전체 보고서는 전송하지 않습니다. 펌웨어 OTA 버전은 바뀌지 않습니다.",
+      "file_name": "TB371FC_OneUI9.0_FotaAgent_Bluetooth_Log_Share_OneUI_ManualTest_OTA.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-ota-app-bluetooth-log-share-2/TB371FC_OneUI9.0_FotaAgent_Bluetooth_Log_Share_OneUI_ManualTest_OTA.zip",
+      "sha256": "54b3377b3a1999e1cfce5a75eb767df86d2f4a38493c8ec324f4ee4deca8cfa7",
+      "size_bytes": 990052,
+      "changelog": "One UI 버그 리포트 ZIP의 블루투스 원본 로그 경로를 추가로 확인합니다. 원본이 없으면 요약만 포함된다고 표시합니다. 개발자 옵션에서 보고서를 만든 뒤 완료 알림의 공유 → 버그 리포트 / 문의를 선택하세요. 전체 보고서나 스크린샷은 전송하지 않으며 펌웨어 OTA 버전은 그대로입니다.",
       "changelog_i18n": {
-        "ko": "OTA 앱의 블루투스 로그 공유 기능만 시험합니다. 개발자 옵션에서 만든 버그 리포트의 완료 알림에서 공유 → 버그 리포트 / 문의를 선택하세요. 앱은 블루투스 원본 또는 요약만 꺼내며, 기존 티켓을 선택하고 전송을 눌러야 업로드합니다. 전체 보고서는 전송하지 않습니다. 펌웨어 OTA 버전은 바뀌지 않습니다.",
-        "en": "Manual OTA app test for sharing Bluetooth logs. Open the completion notification for a Developer options bug report and choose Share → Bug report / Contact. The app extracts only the Bluetooth log or summary and sends it only after you select an existing ticket and tap Send. The full report is not sent. Your firmware OTA version does not change.",
-        "ja": "OTA アプリの Bluetooth ログ共有機能の手動テストです。開発者向けオプションで作成したバグレポートの完了通知から、共有 → バグ報告／問い合わせを選択します。Bluetooth ログまたは概要だけを抽出し、既存の問い合わせと送信を選んだ場合にだけ送信します。レポート全体は送信せず、ファームウェアの OTA バージョンも変わりません。",
-        "zh-CN": "OTA 应用蓝牙日志共享的手动测试。请打开开发者选项生成的错误报告完成通知，选择分享 → 错误报告／咨询。应用只提取蓝牙原始日志或摘要，选择现有工单并点击发送后才上传，不会发送完整报告或更改固件 OTA 版本。",
-        "zh-TW": "OTA 應用程式藍牙記錄分享的手動測試。請開啟開發人員選項產生的錯誤回報完成通知，再選擇分享 → 錯誤回報／詢問。程式只擷取藍牙原始記錄或摘要，選擇現有工單並按下傳送才會上傳。不會傳送完整報告，也不會變更韌體 OTA 版本。",
-        "vi": "Bản thử nghiệm cài thủ công cho tính năng chia sẻ nhật ký Bluetooth của ứng dụng OTA. Mở thông báo hoàn tất báo cáo lỗi từ Tùy chọn nhà phát triển và chọn Chia sẻ → Báo cáo lỗi / Liên hệ. Ứng dụng chỉ trích nhật ký Bluetooth hoặc bản tóm tắt và chỉ tải lên khi bạn chọn phiếu có sẵn rồi nhấn Gửi. Không gửi toàn bộ báo cáo và không đổi phiên bản OTA của firmware.",
-        "ru": "Ручной тест передачи журналов Bluetooth в приложении OTA. Откройте уведомление о готовности отчёта из настроек разработчика и выберите «Поделиться → Отчёт об ошибке / Связаться». Приложение извлекает только журнал Bluetooth или сводку и отправляет их после выбора существующего обращения и нажатия «Отправить». Весь отчёт не отправляется, версия прошивки OTA не меняется."
+        "ko": "One UI 버그 리포트 ZIP의 블루투스 원본 로그 경로를 추가로 확인합니다. 원본이 없으면 요약만 포함된다고 표시합니다. 개발자 옵션에서 보고서를 만든 뒤 완료 알림의 공유 → 버그 리포트 / 문의를 선택하세요. 전체 보고서나 스크린샷은 전송하지 않으며 펌웨어 OTA 버전은 그대로입니다.",
+        "en": "Checks additional One UI paths for the original Bluetooth HCI log in a system bug report. If the original is absent, the app clearly labels the attachment as summary-only. Open the bug report completion notification and choose Share → Bug report / Contact. The full report and screenshots are not sent, and the firmware OTA version does not change.",
+        "ja": "One UI のバグレポートで Bluetooth の元の HCI ログを探す場所を追加しました。元のログがない場合は概要のみと表示します。完了通知から「共有 → バグ報告／問い合わせ」を選択してください。レポート全体やスクリーンショットは送信せず、ファームウェアの OTA バージョンは変わりません。",
+        "zh-CN": "新增对 One UI 错误报告中蓝牙 HCI 原始日志路径的检查。未找到原始日志时会标注仅附加摘要。请从报告完成通知选择“分享 → 错误报告／咨询”。不会发送完整报告或截图，也不会更改固件 OTA 版本。",
+        "zh-TW": "新增檢查 One UI 錯誤回報中的藍牙 HCI 原始記錄路徑。若找不到原始記錄，會標示僅附加摘要。請從回報完成通知選擇「分享 → 錯誤回報／詢問」。不會傳送完整回報或螢幕截圖，也不會變更韌體 OTA 版本。",
+        "vi": "Kiểm tra thêm các vị trí chứa nhật ký HCI Bluetooth gốc trong báo cáo lỗi One UI. Nếu không tìm thấy nhật ký gốc, ứng dụng sẽ ghi rõ rằng chỉ có bản tóm tắt. Mở thông báo hoàn tất và chọn Chia sẻ → Báo cáo lỗi / Liên hệ. Không gửi toàn bộ báo cáo hay ảnh chụp màn hình và không đổi phiên bản OTA của firmware.",
+        "ru": "Добавлена проверка путей к исходному журналу Bluetooth HCI в отчёте об ошибке One UI. Если исходного журнала нет, приложение укажет, что доступна только сводка. В уведомлении о завершении выберите «Поделиться → Отчёт об ошибке / Связаться». Отчёт целиком и снимки экрана не отправляются, версия прошивки OTA не меняется."
       },
       "manual_only": true
     },
