@@ -1,28 +1,8 @@
 {
-  "latest_version_code": -4,
-  "latest_version_name": "Pen Companion ZUI + Remote Buttons (Manual Test)",
+  "latest_version_code": -7,
+  "latest_version_name": "R8 SB22: 612B 원격 버튼 분리 (수동 시험)",
   "release_date": "2026-12-11",
   "releases": [
-    {
-      "version_code": -4,
-      "version_name": "Pen Companion ZUI + Remote Buttons (Manual Test)",
-      "release_date": "2026-12-11",
-      "file_name": "TB371FC_OneUI9.0_Pen_ZUI_Mapping_ManualTest_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-pen-zui-mapping-1/TB371FC_OneUI9.0_Pen_ZUI_Mapping_ManualTest_OTA.zip",
-      "sha256": "36471c3912a39b1de6063228702c1ad781ac2bddd8cd9c3167e213d2a8811a46",
-      "size_bytes": 300560,
-      "changelog": "R7.6(v15) 전용 수동 시험판입니다. 펜 앱에서 One UI/ZUI식 메뉴, 원격 1·2·3회 동작과 Easy Jot을 선택할 수 있습니다. 기본값은 기존 동작을 유지합니다. 17EF:612B의 매핑 파일은 적용됐지만 실제 클릭은 검증 전입니다. 기기에서 먼 거리 1·2·3회 테스트 전 펜을 재연결하세요.",
-      "changelog_i18n": {
-        "ko": "R7.6(v15) 전용 수동 시험판입니다. 펜 앱에서 One UI/ZUI식 메뉴, 원격 1·2·3회 동작과 Easy Jot을 선택할 수 있습니다. 기본값은 기존 동작을 유지합니다. 17EF:612B의 매핑 파일은 적용됐지만 실제 클릭은 검증 전입니다. 기기에서 먼 거리 1·2·3회 테스트 전 펜을 재연결하세요.",
-        "en": "Manual test for R7.6 (v15) only. Choose the One UI or ZUI-style menu, remote button actions for one, two or three presses, and Easy Jot in Pen Companion. Original behavior stays on by default. The 17EF:612B key layout has been deployed, but actual pen clicks are unverified. Reconnect the pen before testing away from the screen.",
-        "ja": "R7.6（v15）専用の手動テストです。ペンアプリで One UI／ZUI 風メニュー、リモートボタンの1・2・3回押し、Easy Jot を選択できます。既定では従来の動作を維持します。17EF:612B のキーマップは適用済みですが、実機のペン操作は未確認です。画面から離れて試す前にペンを再接続してください。",
-        "zh-CN": "仅适用于 R7.6（v15）的手动测试版。可在触控笔应用中选择 One UI／ZUI 风格菜单、自定义遥控按键的单击、双击和三击，以及启用 Easy Jot。默认保留原有行为。已部署 17EF:612B 按键映射，但实际按键尚未验证。请重新连接触控笔，再远离屏幕测试。",
-        "zh-TW": "僅適用於 R7.6（v15）的手動測試版。可在觸控筆應用程式選擇 One UI／ZUI 風格選單、自訂遙控按鈕的單按、雙按和三按，以及開啟 Easy Jot。預設保留原有操作。已套用 17EF:612B 按鍵對應，但尚未用實體筆驗證。請重新連線後將筆遠離螢幕測試。",
-        "vi": "Bản thử nghiệm thủ công chỉ dành cho R7.6 (v15). Trong ứng dụng bút, bạn có thể chọn menu One UI hoặc kiểu ZUI, tùy chỉnh một, hai hoặc ba lần nhấn nút từ xa và bật Easy Jot. Mặc định vẫn giữ cách hoạt động cũ. Đã áp dụng ánh xạ 17EF:612B nhưng chưa xác minh nút trên bút thật. Hãy kết nối lại bút rồi thử khi để bút xa màn hình.",
-        "ru": "Ручной тест только для R7.6 (v15). В приложении пера можно выбрать меню One UI или в стиле ZUI, настроить одно, два или три удалённых нажатия и включить Easy Jot. По умолчанию сохраняется прежнее поведение. Раскладка 17EF:612B применена, но нажатия на физическом пере ещё не проверены. Перед тестом вдали от экрана переподключите перо."
-      },
-      "manual_only": true
-    },
     {
       "version_code": -7,
       "version_name": "R8 SB22: 612B 원격 버튼 분리 (수동 시험)",
@@ -33,47 +13,6 @@
       "size_bytes": 556826,
       "changelog": "정식 R8(v20) 및 Lenovo 17EF:612B 전용 수동 시험판입니다. 기존 펜 필기·필압 초기화와 키 매핑을 변경하지 않습니다. 원격 버튼은 해당 펜의 구분 가능한 1·2·3회 신호만 별도로 읽고, 스타일러스 펜 설정에서 사용자가 직접 지정한 동작에 연결합니다.\n\n정식 R8에서 설치를 시작하세요. 기존 SB22 또는 ZUI 버튼 시험판을 사용 중이면 먼저 정식 R8로 돌아가 필기·필압이 정상인지 확인하세요. 설치 후 부팅 10분 안에 삼성노트에서 필기와 필압을 확인한 다음, 설정 → 스타일러스 펜에서 사용자 지정 버튼 동작을 켜고 배정해 화면에서 떨어진 상태의 1·2·3회 클릭을 몇 초 간격으로 시험하세요. 10분이 지나면 수신 프로그램이 종료되며, 다시 시험하려면 재부팅하세요.\n\n실물 펜 동작은 아직 미검증입니다. 이상 시 더 시험하지 말고 정식 저장소에서 R8(v20)을 다시 설치하세요. 사용자 데이터 초기화는 필요하지 않습니다.",
       "manual_only": true
-    },
-    {
-      "version_code": -6,
-      "version_name": "R8 SB22: 612B 기존 입력 보존 (수동 시험·1회 부팅)",
-      "release_date": "2026-12-11",
-      "file_name": "TB371FC_R8_SB22_612B_Preserve_OneBoot_LocalQA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r8-sb22-612b-preserve-oneboot/TB371FC_R8_SB22_612B_Preserve_OneBoot_LocalQA.zip",
-      "sha256": "ef28da278c68ed41bbc66e28d21357278a7d207d476fd3e606397cbcf8d7dfb6",
-      "size_bytes": 371790,
-      "changelog": "정식 R8(v20)과 17EF:612B 전용 수동 시험판입니다. 기존 입력 매핑을 그대로 두고 펜 1·2·3회 동작에 해당하는 항목만 추가합니다. 기존 SB22 시험판과 구분해 ‘612B 기존 입력 보존’ 항목을 골라 주세요.\n설치 후 추가 재부팅 전에 펜을 재연결하고, 먼저 삼성노트 필기와 기존 펜 버튼·지우개가 이전처럼 동작하는지 확인하세요. 이후 원거리에서 1·2·3회 버튼을 몇 초 간격으로 시험하고, 필요하면 OTA 버그 리포트 → 펜 진단 → 원격 버튼 진단을 보내 주세요. 기대 코드는 각각 326·327·328입니다.\n실물 펜은 아직 검증하지 않았습니다. 펜 입력이 불안정하면 추가 시험을 중단하고 한 번 더 재부팅하세요. 이 시험 매핑은 해당 부팅에만 적용되며, 정식 버전과 OTA·펜 앱은 바꾸지 않습니다.",
-      "manual_only": true
-    },
-    {
-      "version_code": -5,
-      "version_name": "R8 SB22: 612B 펜 버튼 (수동 시험·1회 부팅)",
-      "release_date": "2026-12-11",
-      "file_name": "TB371FC_R8_SB22_612B_OneBoot_ManualTest_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r8-sb22-612b-oneboot/TB371FC_R8_SB22_612B_OneBoot_ManualTest_OTA.zip",
-      "sha256": "142c749049ffc357ed19200e33c2851e4150faf18262970adf1c6bd1e5726dae",
-      "size_bytes": 366545,
-      "changelog": "정식 R8(v20) + 17EF:612B 전용. 자동 업데이트가 아닌 버전 선택으로만 설치하세요.\n설치가 끝나면 추가 재부팅 없이 펜을 한 번 연결 해제했다 다시 연결한 뒤, OTA 버그 리포트 → 펜 진단 → 원격 버튼 진단에서 화면과 떨어진 상태로 1회·2회·3회 클릭을 각각 몇 초 간격으로 시험하세요.\n기대 결과는 F13/F14/F15(326/327/328)입니다. 순정 R8 설치기 자체는 시험 부팅 중 복원되며, 한 번 더 재부팅하면 시험 매핑이 해제됩니다. 기존 One UI/ZUI 메뉴, 펜 앱, 미디어 및 설치 버전은 바꾸지 않습니다. 실물 입력 검증 대기 중입니다.",
-      "manual_only": true
-    },
-    {
-      "version_code": 15,
-      "version_name": "R7.6 Official Restore (v15)",
-      "release_date": "2026-12-11",
-      "file_name": "TB371FC_OneUI9.0_R7.6_Official_v15_HDMI_Restore_OTA.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/v17/TB371FC_OneUI9.0_R7.6_Official_v15_HDMI_Restore_OTA.zip",
-      "sha256": "5c345ee51b95eb26959bde32e0020a71088ed241dd90cce3a40eb71e54ff161e",
-      "size_bytes": 70950433,
-      "changelog": "HDMI 시험 정책을 제거하고 정식 R7.6(v15) 파일과 기존 오디오 정책을 함께 복구합니다. 설치 후 공식 저장소를 선택하세요.",
-      "changelog_i18n": {
-        "ko": "HDMI 시험 정책을 제거하고 정식 R7.6(v15) 파일과 기존 오디오 정책을 함께 복구합니다. 설치 후 공식 저장소를 선택하세요.",
-        "en": "Restores the official R7.6 (v15) files and pre-test audio policy. After installation, select the official repository.",
-        "ja": "正式版 R7.6 (v15) のファイルとテスト前のオーディオ設定を復元します。インストール後、公式リポジトリを選択してください。",
-        "zh-CN": "恢复正式版 R7.6 (v15) 文件和测试前的音频策略。安装后请选择官方仓库。",
-        "zh-TW": "還原正式版 R7.6 (v15) 檔案及測試前的音訊政策。安裝後請選擇官方儲存庫。",
-        "vi": "Khôi phục các tệp của bản chính thức R7.6 (v15) và chính sách âm thanh trước khi thử nghiệm. Sau khi cài đặt, hãy chọn kho chính thức.",
-        "ru": "Восстанавливает файлы официальной версии R7.6 (v15) и исходную конфигурацию звука. После установки выберите официальный репозиторий."
-      }
     }
   ]
 }
