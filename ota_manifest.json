@@ -35,6 +35,17 @@
       "size_bytes": 73195385,
       "changelog": "TB371FC 정식 R8.2(v22) 기반 누적 시험판입니다. Qualcomm 무선 디스플레이 설정에서 ContentProtection/Valid만 0에서 1로 변경합니다. 다른 수동 시험판의 수정 사항은 포함하지 않습니다.\n\n재부팅 후 Smart View에서 TV 연결과 일반 화면 출력을 확인해 주세요. 삼성 ISehHdcp 서비스나 보안 펌웨어는 포함하지 않습니다. TV 연결과 HDCP 인증은 미검증이며 연결에 실패할 수 있습니다.\n\n시험판은 재부팅 후에도 유지됩니다. 원복하려면 업데이트 앱에서 OTA 패치 전체 롤백 후 정식 R8.2(v22)를 다시 설치하세요. 전체 롤백은 다른 OTA 패치도 제거합니다.",
       "manual_only": true
+    },
+    {
+      "version_code": -10,
+      "version_name": "R8.2 배터리 사용량 (수동 시험)",
+      "release_date": "2026-12-13",
+      "file_name": "TB371FC_R8.2_Battery_Usage_Manual_Test.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r82-wqdb-battery-1/TB371FC_R8.2_Battery_Usage_Manual_Test.zip",
+      "sha256": "c7dc5c4d5326d5d025a448697b125bbadac2d9dc4e8f7d3db9395f666f92acfb",
+      "size_bytes": 71762481,
+      "changelog": "TB371FC One UI 9 R8.2(v22) 전용 누적 시험판입니다. 얼굴 인식 자동 복구 시험 패치도 포함합니다.\n\n설정 → 배터리에서 사용량이 0%로 표시되고 앱 내역이 비어 있는 문제를 확인하기 위한 시험입니다. 삼성 통계 서비스가 없을 때 Android가 기록한 첫 방전 구간의 사용량과 앱별 추정치를 읽습니다. 전원 분리부터 재연결까지 한 구간만 대상으로 하며, 재분리하거나 표시 시간대가 바뀌면 결과가 나타나지 않을 수 있습니다. 하루 전체 내역을 복원하지 않습니다.\n\n실기기에서는 통계 변환만 확인했습니다. 이 시험판의 부팅과 삼성 배터리 화면 표시는 아직 검증하지 않았습니다. 시스템 프레임워크 변경은 재시작 후에도 유지됩니다. 부팅에 실패하면 초기화가 필요할 수 있으니, 데이터를 백업하고 Android가 켜지지 않아도 복구할 수 있는 분만 시험해 주세요.",
+      "manual_only": true
     }
   ]
 }
