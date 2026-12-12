@@ -24,6 +24,17 @@
       "size_bytes": 73192243,
       "changelog": "정식 R8.2(v22)에서 얼굴 등록 화면이 비거나 다음 단계로 넘어가지 않는 경우를 위한 누적 시험판입니다.\n\n부팅 시 HIDL 구성이 선택되면 최대 2초 동안 AIDL 얼굴 서비스의 센서 응답을 확인합니다. 센서가 확인되면 등록 전에 AIDL로 전환합니다. 개발 기기에서 강제 HIDL 조건의 대기열 정체와 패치 후 복구를 확인했습니다. 제보 기기에서의 효과는 확인이 필요합니다.\n\n설치 후 재부팅하고 PIN 또는 패턴으로 한 번 잠금을 푼 뒤 설정 → 보안 및 개인정보 보호 → 생체 인식 → 얼굴 인식에서 등록 화면과 실제 잠금 해제를 확인해 주세요. 기존 얼굴을 먼저 삭제할 필요는 없습니다.\n\n시험판은 재부팅 후에도 유지됩니다. 정식판으로 복귀하려면 공식 저장소에서 버전 선택 설치로 R8.2(v22)를 다시 설치하세요.",
       "manual_only": true
+    },
+    {
+      "version_code": -9,
+      "version_name": "R8.2 Smart View HDCP 활성화 (수동 시험)",
+      "release_date": "2026-12-13",
+      "file_name": "TB371FC_R8.2_SmartView_HDCP_Test.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r82-smartview-hdcp-1/TB371FC_R8.2_SmartView_HDCP_Test.zip",
+      "sha256": "840a6d826a64bce853c6044a4fbde8d916cca861e9a7f4a33cb9cc953303707e",
+      "size_bytes": 73195385,
+      "changelog": "TB371FC 정식 R8.2(v22) 기반 누적 시험판입니다. Qualcomm 무선 디스플레이 설정에서 ContentProtection/Valid만 0에서 1로 변경합니다. 다른 수동 시험판의 수정 사항은 포함하지 않습니다.\n\n재부팅 후 Smart View에서 TV 연결과 일반 화면 출력을 확인해 주세요. 삼성 ISehHdcp 서비스나 보안 펌웨어는 포함하지 않습니다. TV 연결과 HDCP 인증은 미검증이며 연결에 실패할 수 있습니다.\n\n시험판은 재부팅 후에도 유지됩니다. 원복하려면 업데이트 앱에서 OTA 패치 전체 롤백 후 정식 R8.2(v22)를 다시 설치하세요. 전체 롤백은 다른 OTA 패치도 제거합니다.",
+      "manual_only": true
     }
   ]
 }
