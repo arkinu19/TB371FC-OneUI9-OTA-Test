@@ -101,6 +101,17 @@
       "size_bytes": 71828167,
       "changelog": "TB371FC R9 수동 시험용. 첫 PIN 해제 후 저장한 4/6/8/12 GiB를 사용하도록 시도합니다. 잠금 해제 지연·메모리 압력·두 처리기 미합의 시 기본값이 적용될 수 있습니다. 설정 직후 다시 재부팅해 확인하세요. Android와 OTA 앱이 실행될 때만 -15로 두 원본 파일을 복원할 수 있습니다. 미검증 시험판입니다.",
       "manual_only": true
+    },
+    {
+      "version_code": -16,
+      "version_name": "R9.3 배터리 사용량 실시간·장시간·재부팅 보강 (수동 시험)",
+      "release_date": "2026-12-14",
+      "file_name": "TB371FC_R9.3_Battery_Live_Segments_Test.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r93-battery-live-segments-1/TB371FC_R9.3_Battery_Live_Segments_Test.zip",
+      "sha256": "13d5c6d1fbfae7a2720faf837b4f4e37d1a07be5ccf449258568c3137dec3a3d",
+      "size_bytes": 71786185,
+      "changelog": "정식 R9.3(v26) 누적 오버레이 기반 수동 시험판입니다.\n\n디바이스 케어 → 배터리 사용량에서 실제 사용 기록이 있는데도 0% / '앱에서 사용한 내역이 없습니다'로 표시되는 3가지 제약을 개선했습니다.\n1. 충전기 미연결(방전 진행 중) 오픈 구간 실시간 표시 지원\n2. 2시간 표시 구간 경계를 넘는 장시간 연속 방전을 2시간 블록별로 자동 분할 집계\n3. 방전 도중 재부팅(SHUTDOWN/START)이 발생해도 전후 유효 방전 구간을 분리해 보존\n4. `/data/system/battery-history/temporary` 아카이브가 없어도 현재 세션 스캔이 정상 실행되도록 수정\n\n설치 후 재부팅하고 디바이스 케어(배터리) 화면에서 사용량이 정상 표시되는지 확인해 주세요. (기존 10분 그래프 캐시가 남아 있을 수 있으므로 즉시 반영되지 않으면 디바이스 케어 앱 강제 종료 후 다시 열어 주세요.)",
+      "manual_only": true
     }
   ]
 }
