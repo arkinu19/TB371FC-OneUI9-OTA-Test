@@ -90,6 +90,17 @@
       "size_bytes": 71824763,
       "changelog": "TB371FC R9 테스트 복원용입니다. 정식 R9 누적 파일과 기존 Qualcomm 설정을 다시 적용합니다. zRAM 수정판이 아니며 새 설정을 보장하지 않습니다. Android와 OTA 앱이 정상 실행되는 경우에만 사용할 수 있습니다. 적용 후 두 파일과 재부팅 상태를 각각 확인해야 합니다.",
       "manual_only": true
+    },
+    {
+      "version_code": -14,
+      "version_name": "R9 zRAM PIN 첫 잠금 해제 (수동 시험)",
+      "release_date": "2026-12-14",
+      "file_name": "TB371FC_R9_ZRAM_PIN_Manual_Test.zip",
+      "download_url": "https://raw.githubusercontent.com/arkinu19/TB371FC-OneUI9-OTA-Test/main/TB371FC_R9_ZRAM_PIN_Manual_Test.zip",
+      "sha256": "342be1368515161a751b7b04719939da0376e21e35ea6e464be45141f07c91d8",
+      "size_bytes": 71828167,
+      "changelog": "TB371FC R9 수동 시험용. 첫 PIN 해제 후 저장한 4/6/8/12 GiB를 사용하도록 시도합니다. 잠금 해제 지연·메모리 압력·두 처리기 미합의 시 기본값이 적용될 수 있습니다. 설정 직후 다시 재부팅해 확인하세요. Android와 OTA 앱이 실행될 때만 -15로 두 원본 파일을 복원할 수 있습니다. 미검증 시험판입니다.",
+      "manual_only": true
     }
   ]
 }
