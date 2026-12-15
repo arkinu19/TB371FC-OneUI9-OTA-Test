@@ -37,50 +37,6 @@
       "manual_only": true
     },
     {
-      "version_code": -10,
-      "version_name": "R8.2 배터리 사용량 (수동 시험)",
-      "release_date": "2026-12-13",
-      "file_name": "TB371FC_R8.2_Battery_Usage_Manual_Test.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r82-wqdb-battery-1/TB371FC_R8.2_Battery_Usage_Manual_Test.zip",
-      "sha256": "c7dc5c4d5326d5d025a448697b125bbadac2d9dc4e8f7d3db9395f666f92acfb",
-      "size_bytes": 71762481,
-      "changelog": "TB371FC One UI 9 R8.2(v22) 전용 누적 시험판입니다. 얼굴 인식 자동 복구 시험 패치도 포함합니다.\n\n설정 → 배터리에서 사용량이 0%로 표시되고 앱 내역이 비어 있는 문제를 확인하기 위한 시험입니다. 삼성 통계 서비스가 없을 때 Android가 기록한 첫 방전 구간의 사용량과 앱별 추정치를 읽습니다. 전원 분리부터 재연결까지 한 구간만 대상으로 하며, 재분리하거나 표시 시간대가 바뀌면 결과가 나타나지 않을 수 있습니다. 하루 전체 내역을 복원하지 않습니다.\n\n실기기에서는 통계 변환만 확인했습니다. 이 시험판의 부팅과 삼성 배터리 화면 표시는 아직 검증하지 않았습니다. 시스템 프레임워크 변경은 재시작 후에도 유지됩니다. 부팅에 실패하면 초기화가 필요할 수 있으니, 데이터를 백업하고 Android가 켜지지 않아도 복구할 수 있는 분만 시험해 주세요.",
-      "manual_only": true
-    },
-    {
-      "version_code": -11,
-      "version_name": "R8.2 앱별 배터리 상세 (수동 시험)",
-      "release_date": "2026-12-13",
-      "file_name": "TB371FC_R8.2_Battery_Detail_Manual_Test.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r82-wqdb-battery-detail-1/TB371FC_R8.2_Battery_Detail_Manual_Test.zip",
-      "sha256": "2d56ec91ca5af5783f9966034d5fa366c01c12334da342266c7da8f0893f31fb",
-      "size_bytes": 71765634,
-      "changelog": "TB371FC One UI 9 R8.2(v22)용 누적 시험판입니다. 이전 배터리 시험판(-10)의 사용량 집계와 얼굴 인식 자동 복구 패치를 유지합니다.\n\n설정 → 배터리 → 앱별 상세 화면에서 CPU 시간과 무선 통신 등 추가 통계를 연결합니다. 통계 초기화 이후 처음 전원을 분리했다가 다시 연결한 한 구간만 대상으로 합니다. 그 구간과 Android의 배터리 사용 시간이 정확히 일치할 때만 앱별 값을 반영합니다. 충전 중 다시 분리했거나 집계 시간대를 넘기면 표시되지 않을 수 있습니다.\n\n같은 기기에서 CPU 시간 변환을 확인했습니다. 다른 항목은 양수 실측과 화면 표시를 아직 검증하지 못했습니다. 기록이 없거나 검증할 수 없는 항목은 0으로 보일 수 있습니다. Wi-Fi와 모바일 데이터는 전송량이 아닌 송수신 패킷 수입니다.\n\n설치 후 재부팅이 필요합니다. 앱에 이전 수치가 남으면 약 10분 뒤 배터리 화면을 나갔다가 다시 열어 주세요. 이 시험판의 부팅과 실제 앱 화면은 아직 검증 전입니다. 이상이 있으면 테스트 저장소에서 이전 배터리 시험판(-10)을 다시 선택하세요. 부팅 실패 시 초기화가 필요할 수 있으므로 백업과 복구 수단을 갖춘 분만 시험해 주세요.",
-      "manual_only": true
-    },
-    {
-      "version_code": -12,
-      "version_name": "R8.2 배터리 사용 기록 보정 (수동 시험)",
-      "release_date": "2026-12-13",
-      "file_name": "TB371FC_R8.2_Battery_Duration_Manual_Test.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r82-wqdb-battery-duration-1/TB371FC_R8.2_Battery_Duration_Manual_Test.zip",
-      "sha256": "10af1640d26089056380aefedfdce440eebf3b125128aa64b9da5440e7f1f5d5",
-      "size_bytes": 71766792,
-      "changelog": "TB371FC One UI 9 R8.2(v22)용 누적 시험판입니다. 이전 시험판(-11)의 앱별 배터리 상세 정보와 얼굴 인식 자동 복구 패치를 유지합니다.\n\n설정 → 배터리에서 사용 기록이 있는데도 0%로 표시되는 경우를 보정합니다. 마지막 잔량 하락 후 충전기를 다시 연결하기까지 남은 시간 때문에 기록이 빠졌을 때, Android의 배터리 사용 시간과 화면 상태 기록이 정확히 일치해야 반영합니다.\n\n통계 초기화 후 첫 번째 방전을 마치고 충전기를 다시 연결한 경우만 대상입니다. 사용 중 실시간 갱신, 여러 차례의 방전 합산, 30분 단위 그래프 분배는 이번 변경에 포함되지 않습니다. 이전 값이 남으면 약 10분 뒤 배터리 화면을 다시 열어 주세요.\n\nPC에서 검증했으며 이 시험판의 실제 부팅과 화면 표시는 아직 확인 전입니다. 백업과 복구 수단이 있는 분만 시험해 주세요. 설치 후 재부팅이 필요하며, 이상이 있으면 부팅 가능한 상태에서 이전 시험판(-11)을 선택할 수 있습니다. 부팅 실패 시 초기화가 필요할 수 있습니다.",
-      "manual_only": true
-    },
-    {
-      "version_code": -13,
-      "version_name": "R8.2 시스템 UID 앱별 배터리 상세 (수동 시험)",
-      "release_date": "2026-12-13",
-      "file_name": "TB371FC_R8.2_Battery_System_Detail_Manual_Test.zip",
-      "download_url": "https://raw.githubusercontent.com/arkinu19/TB371FC-OneUI9-OTA-Test/main/TB371FC_R8.2_Battery_System_Detail_Manual_Test.zip",
-      "sha256": "6c217476b11bd21addd1b5aaabb80e8bf091a2163da37e73d261e19f5ad770cc",
-      "size_bytes": 71766765,
-      "changelog": "TB371FC One UI 9 R8.2(v22)용 누적 시험판입니다. 이전 시험판(-12)의 앱별 배터리 상세, 방전 기록 보정 및 얼굴 인식 자동 복구 패치를 유지합니다.\n\n설정 → 배터리 → 앱별 상세에서 시스템 UID(1000~9999)의 상세 사용량이 누락되는 문제를 수정합니다. 일반 앱의 기존 전력 계산은 유지하면서, 통계 초기화 경계와 배터리 사용 구간이 정확히 일치하는 경우에만 시스템 UID의 CPU, Wakelock, 모바일/Wi-Fi 송수신 패킷, 모바일 라디오, GPS, Bluetooth 스캔, 오디오, 동기화 및 확인 가능한 Wake Alarm 정보를 추가합니다. 통계가 없거나 구간이 일치하지 않는 항목은 임의로 만들지 않습니다.\n\n모바일 및 Wi-Fi 값은 바이트가 아닌 송수신 패킷 수입니다. 첫 방전 구간만 대상이며, 실시간 갱신, 여러 방전 합산, 30분 그래프 분배는 포함하지 않습니다. 기기 부팅과 framework.jar 해시 검증은 완료했습니다. 실제 앱 화면의 시스템 UID 상세 행은 유효한 방전 구간이 확보된 뒤 확인해야 합니다. 현재 배터리 화면은 DURATION_UNAVAILABLE을 반환하므로 아직 화면 표시까지 검증된 것은 아닙니다. 설치 후 재부팅이 필요합니다. 이상이 있으면 이전 시험판(-12)을 선택하세요. 부팅 실패 시 초기화가 필요할 수 있으므로 백업과 복구 수단을 갖춘 분만 시험해 주세요.",
-      "manual_only": true
-    },
-    {
       "version_code": -15,
       "version_name": "R9 zRAM 원본 복원 · 부팅 가능한 기기 전용 (수동 시험)",
       "release_date": "2026-12-14",
@@ -103,14 +59,14 @@
       "manual_only": true
     },
     {
-      "version_code": -16,
-      "version_name": "R9.3 배터리 사용량 실시간·장시간·재부팅 보강 (수동 시험)",
-      "release_date": "2026-12-14",
-      "file_name": "TB371FC_R9.3_Battery_Live_Segments_Test.zip",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r93-battery-live-segments-1/TB371FC_R9.3_Battery_Live_Segments_Test.zip",
-      "sha256": "13d5c6d1fbfae7a2720faf837b4f4e37d1a07be5ccf449258568c3137dec3a3d",
-      "size_bytes": 71786185,
-      "changelog": "정식 R9.3(v26) 누적 오버레이 기반 수동 시험판입니다.\n\n디바이스 케어 → 배터리 사용량에서 실제 사용 기록이 있는데도 0% / '앱에서 사용한 내역이 없습니다'로 표시되는 3가지 제약을 개선했습니다.\n1. 충전기 미연결(방전 진행 중) 오픈 구간 실시간 표시 지원\n2. 2시간 표시 구간 경계를 넘는 장시간 연속 방전을 2시간 블록별로 자동 분할 집계\n3. 방전 도중 재부팅(SHUTDOWN/START)이 발생해도 전후 유효 방전 구간을 분리해 보존\n4. `/data/system/battery-history/temporary` 아카이브가 없어도 현재 세션 스캔이 정상 실행되도록 수정\n\n설치 후 재부팅하고 디바이스 케어(배터리) 화면에서 사용량이 정상 표시되는지 확인해 주세요. (기존 10분 그래프 캐시가 남아 있을 수 있으므로 즉시 반영되지 않으면 디바이스 케어 앱 강제 종료 후 다시 열어 주세요.)",
+      "version_code": -17,
+      "version_name": "R9.3 배터리 사용량 보정 v15 (수동 시험)",
+      "release_date": "2026-12-15",
+      "file_name": "TB371FC_R9.3_Battery_Usage_v15_Manual_Test.zip",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r93-battery-usage-v15/TB371FC_R9.3_Battery_Usage_v15_Manual_Test.zip",
+      "sha256": "02a79fb26f6ecf7e503d9223edd8bfc8ba9c8117f9d9e7f7f391d2bebc3d3da7",
+      "size_bytes": 71790650,
+      "changelog": "TB371FC One UI 9.0 R9.3(v26) 기반 수동 시험판입니다. PC 로그 재생과 패키지 검사를 통과했으며 실기기 동작은 검증 전입니다.\n\n• 충전기를 다시 연결하기 전에도 방전 중 잔량 변화를 집계하도록 수정했습니다.\n• 장시간 사용과 재부팅 전후에 앱별 화면 켜짐 시간이 일부 빠지거나 중복되는 문제를 보완했습니다.\n• 앱별 타이머가 없을 때는 확인 가능한 사용 기록만 보완합니다. 과거에 저장되지 않은 사용량이나 전력 정보가 없는 앱은 표시되지 않을 수 있습니다.\n\nR9.3 사용자는 중요한 데이터를 백업한 뒤 버전 선택 설치에서 이 항목을 선택해 주세요. 설치 후 재부팅하고 마지막 업데이트에서 버전을 확인해 주세요. 다른 수동 시험판과 함께 적용하면 기존 변경이 덮어써질 수 있습니다.",
       "manual_only": true
     }
   ]
