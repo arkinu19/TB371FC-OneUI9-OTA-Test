@@ -1,0 +1,30 @@
+{
+  "announcements": [
+    {
+      "published_at": "2026-12-16",
+      "title": "공지 QA 이전",
+      "body": "이전 공지 QA 본문",
+      "title_i18n": {
+        "ko": "공지 QA 이전",
+        "en": "Older notice QA"
+      },
+      "body_i18n": {
+        "ko": "이전 공지 QA 본문",
+        "en": "Older notice QA body"
+      }
+    },
+    {
+      "published_at": "2026-12-18",
+      "title": "공지 QA 최신",
+      "body": "최신 공지 QA 본문",
+      "title_i18n": {
+        "ko": "공지 QA 최신",
+        "en": "Latest notice QA"
+      },
+      "body_i18n": {
+        "ko": "최신 공지 QA 본문",
+        "en": "Latest notice QA body"
+      }
+    }
+  ]
+}
