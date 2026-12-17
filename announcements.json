@@ -24,7 +24,8 @@
       "body_i18n": {
         "ko": "최신 공지 QA 본문",
         "en": "Latest notice QA body"
-      }
+      },
+      "body_path": "announcements/qa-markdown.md"
     }
   ]
 }
