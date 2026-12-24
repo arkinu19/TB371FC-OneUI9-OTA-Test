@@ -9,14 +9,14 @@
       "manual_only": true,
       "target_model": "TB371FC",
       "patch_id": "play-integrity",
-      "patch_version": "1.0",
+      "patch_version": "1.1",
       "base_min": 36,
       "base_max": 36,
-      "version_name": "Play Integrity 1.0",
-      "file_name": "TB371FC_PATCH_play-integrity_1.0.zip",
-      "size_bytes": 20212685,
-      "sha256": "b3d577f644b27e7271235bc0415050fed1ee1944d6e201ed8ec93bff1c4eabd6",
-      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r13-play-integrity-1/TB371FC_PATCH_play-integrity_1.0.zip",
+      "version_name": "Play Integrity 1.1",
+      "file_name": "TB371FC_PATCH_play-integrity_1.1.zip",
+      "size_bytes": 20215153,
+      "sha256": "4b56d2905bd5efaa1d26a2dc4c6053cfbd1d91f0bc98acfe1f56ed7167789a80",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r13-play-integrity-1.1/TB371FC_PATCH_play-integrity_1.1.zip",
       "release_date": "2026-12-24"
     }
   ]
