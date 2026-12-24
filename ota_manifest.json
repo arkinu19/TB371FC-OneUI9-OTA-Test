@@ -4,6 +4,22 @@
   "release_date": "2026-12-11",
   "releases": [
     {
+      "package": "patch",
+      "in_app_install": true,
+      "manual_only": true,
+      "target_model": "TB371FC",
+      "patch_id": "play-integrity",
+      "patch_version": "1.0",
+      "base_min": 36,
+      "base_max": 36,
+      "version_name": "Play Integrity 1.0",
+      "file_name": "TB371FC_PATCH_play-integrity_1.0.zip",
+      "size_bytes": 20212685,
+      "sha256": "b3d577f644b27e7271235bc0415050fed1ee1944d6e201ed8ec93bff1c4eabd6",
+      "download_url": "https://github.com/arkinu19/TB371FC-OneUI9-OTA-Test/releases/download/test-r13-play-integrity-1/TB371FC_PATCH_play-integrity_1.0.zip",
+      "release_date": "2026-12-24"
+    },
+    {
       "version_code": -7,
       "version_name": "R8 SB22: 612B 원격 버튼 분리 (수동 시험)",
       "release_date": "2026-12-11",
